@@ -263,7 +263,7 @@ function footer(photo) {
     '<p class="photo-credit">' + credit + '</p></div>' +
     '</div></div></footer>';
 }
-const head = (title, desc, theme) => '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
+const head = (title, desc, theme) => '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<link rel="icon" href="data:,">\n' +
   '<meta name="robots" content="noindex, nofollow">\n<title>' + esc(title) + '</title>\n<meta name="description" content="' + esc(desc) + '">\n' +
   '<style>:root{--accent:' + theme.accent + ';--accent-dark:' + theme.accentDark + ';--soft:' + theme.soft + ';--hero:' + theme.hero + '}\n' + CSS + '</style>\n</head>\n';
 
