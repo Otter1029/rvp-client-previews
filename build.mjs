@@ -10,6 +10,7 @@ const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 && args[i + 1] ? args[i + 1] : d; };
 const INPUT = opt("--input");
 const OUT = opt("--out", path.join(HERE, "dist"));
+const EXCLUDE = new Set((opt("--exclude", "") || "").split(",").map(x => x.trim()).filter(Boolean));
 const BASE = opt("--base-url", "https://otter1029.github.io/rvp-client-previews").replace(/\/+$/, "");
 if (!INPUT) { console.error("Usage: node build.mjs --input <json|csv> --out <dir> [--base-url <url>]"); process.exit(2); }
 
@@ -73,7 +74,7 @@ const K = {
   industry: ["industry", "Industry", "vertical", "Vertical", "category", "Category", "business_category"],
   services: ["services", "Services", "verified_services", "service_list", "Services_Offered"],
   rating: ["rating", "Rating", "google_rating", "Public_Reviews_Rating", "public_rating", "stars"],
-  reviews: ["review_count", "Review_Count", "reviews", "Reviews", "reviewCount", "google_reviews", "review_count_google"],
+  reviews: ["public_review_count", "Public_Review_Count", "review_count", "Review_Count", "reviews", "Reviews", "reviewCount", "google_reviews", "review_count_google"],
   notes: ["notes", "Notes", "OSINT_Notes", "osint_notes"],
   stack: ["Detected Platforms / Software Stack", "detected_platforms", "stack"],
   leadId: ["Lead_ID", "lead_id", "leadId", "id"],
@@ -129,13 +130,13 @@ const VERTICALS = {
   trades: { label: "Trades & Contractors", accent: "#B45309", accentDark: "#7C2D12", soft: "#FEF3C7", hero: "#1F2937",
     kw: ["hvac", "plumb", "electric", "roof", "weld", "fabricat", "handyman", "contractor", "construct", "heating", "air condition", "septic", "concrete", "paint", "remodel", "glass", "garage door", "pest", "solar", "insulation", "masonry", "drywall", "flooring", "locksmith", "appliance"] },
   auto: { label: "Auto Services", accent: "#B91C1C", accentDark: "#7F1D1D", soft: "#FEE2E2", hero: "#111827",
-    kw: ["auto", "tire", "mechanic", "detailing", "tow", "car wash", "body shop", "collision", "transmission", "exhaust", "alignment", "vehicle", "truck repair", "oil change"] },
+    kw: ["auto", "tire", "mechanic", "detailing", "tow", "car wash", "body shop", "collision", "transmission", "exhaust", "alignment", "vehicle", "truck repair", "oil change", "motorcycle", "muffler", "small engine", "atv", "auto body", "auto upholster"] },
   landscaping: { label: "Landscaping & Home Services", accent: "#15803D", accentDark: "#14532D", soft: "#DCFCE7", hero: "#14261A",
     kw: ["landscap", "lawn", "tree", "fenc", "excavat", "irrigation", "mowing", "garden", "nursery", "cleaning", "janitorial", "pool", "pressure wash", "home service", "moving", "hauling"] },
   food: { label: "Food & Hospitality", accent: "#C2410C", accentDark: "#7C2D12", soft: "#FFEDD5", hero: "#2A1A12",
     kw: ["restaurant", "taco", "bakery", "panaderia", "cafe", "café", "coffee", "catering", "food truck", "bbq", "bar-b", "barbecue", "cocina", "grill", "diner", "pizza", "brew", "kitchen", "mexican", "burger", "ice cream", "donut", "food"] },
   retail: { label: "Local Retail", accent: "#6D28D9", accentDark: "#4C1D95", soft: "#EDE9FE", hero: "#1E1B2E",
-    kw: ["boutique", "antique", "gift", "hardware", "retail", "store", "shop", "market", "florist", "jewel", "feed", "thrift", "furniture", "gallery"] },
+    kw: ["boutique", "antique", "gift", "hardware", "retail", "store", "shop", "market", "florist", "jewel", "feed", "thrift", "furniture", "gallery", "tailor", "alteration", "dressmaker", "shoe repair", "boot repair", "upholster", "pet supply", "propane"] },
   health: { label: "Health, Beauty & Wellness", accent: "#0F766E", accentDark: "#134E4A", soft: "#CCFBF1", hero: "#0F2321",
     kw: ["salon", "barber", "spa", "wellness", "clinic", "fitness", "gym", "nail", "beauty", "massage", "dental", "dentist", "chiropract", "yoga", "hair", "lash", "tattoo", "veterinar", "groom"] },
   general: { label: "Local Services", accent: "#1D4ED8", accentDark: "#1E3A8A", soft: "#DBEAFE", hero: "#0F172A", kw: [] },
@@ -146,7 +147,7 @@ function classify(explicitVertical, industry, name) {
   if (VERTICALS[ev]) return ev;
   if (VERT_ALIAS[ev]) return VERT_ALIAS[ev];
   const hay = (" " + industry + " " + name + " ").toLowerCase();
-  for (const v of ["food", "auto", "health", "trades", "landscaping", "retail"]) {
+  for (const v of ["food", "auto", "health", "landscaping", "trades", "retail"]) {
     if (VERTICALS[v].kw.some(k => hay.includes(k))) return v;
   }
   return "general";
@@ -165,7 +166,9 @@ const imgUrl = (u, w) => u + (u.includes("?") ? "&" : "?") + (u.includes("pexels
 
 // ---------- normalize leads ----------
 const used = new Map();
-const records = leads.map((L, i) => {
+const indexed = leads.map((L, i) => [L, i]).filter(([L]) => !EXCLUDE.has(str(pick(L, K.leadId))));
+const skipped = leads.length - indexed.length;
+const records = indexed.map(([L, i]) => {
   const name = str(pick(L, K.name));
   if (!name) throw new Error("Lead at index " + i + " has no business name");
   const city = str(pick(L, K.city));
@@ -183,7 +186,8 @@ const records = leads.map((L, i) => {
   const services = parseServices(pick(L, K.services));
   const { rating, count } = parseRating(pick(L, K.rating), pick(L, K.reviews));
   const leadId = str(pick(L, K.leadId));
-  const rowIndex = Number(pick(L, K.rowIndex)) || (i + 2);
+  const idNum = (leadId.match(/(\d+)\s*$/) || [])[1];
+  const rowIndex = Number(pick(L, K.rowIndex)) || (idNum ? Number(idNum) + 1 : i + 2);
   const slugField = str(pick(L, K.slug));
   let slug = slugField ? kebab(slugField) : kebab(name);
   if (used.has(slug)) {
@@ -267,7 +271,7 @@ const head = (title, desc, theme) => '<!DOCTYPE html>\n<html lang="en">\n<head>\
   '<meta name="robots" content="noindex, nofollow">\n<title>' + esc(title) + '</title>\n<meta name="description" content="' + esc(desc) + '">\n' +
   '<style>:root{--accent:' + theme.accent + ';--accent-dark:' + theme.accentDark + ';--soft:' + theme.soft + ';--hero:' + theme.hero + '}\n' + CSS + '</style>\n</head>\n';
 
-const SERVICE_AREA_TOWNS = ["Ingram", "Kerrville", "Hunt", "Center Point", "Comfort", "Bandera", "Medina", "Pipe Creek", "Boerne", "Fredericksburg", "San Antonio"];
+const SERVICE_AREA_TOWNS = ["Ingram", "Kerrville", "Hunt", "Center Point", "Comfort", "Bandera", "Medina", "Pipe Creek", "Boerne", "Fredericksburg", "Spring Branch", "Bulverde", "Helotes", "Leon Valley", "San Antonio", "New Braunfels", "Wimberley", "Johnson City", "Marble Falls"];
 
 function pageFor(r) {
   const t = VERTICALS[r.vertical];
@@ -361,8 +365,14 @@ function indexPage() {
 }
 
 // ---------- write ----------
-fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
+const prevManifestPath = path.join(OUT, "manifest.json");
+if (fs.existsSync(prevManifestPath)) {
+  try {
+    const prev = JSON.parse(fs.readFileSync(prevManifestPath, "utf8"));
+    for (const l of prev.leads || []) if (l.slug && /^[a-z0-9-]+$/.test(l.slug)) fs.rmSync(path.join(OUT, l.slug), { recursive: true, force: true });
+  } catch (e) { console.error("Could not read previous manifest: " + e.message); }
+}
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nDisallow: /\n");
 fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
 fs.writeFileSync(path.join(OUT, "index.html"), indexPage());
@@ -372,10 +382,10 @@ for (const r of records) {
   fs.writeFileSync(path.join(OUT, r.slug, "index.html"), pageFor(r));
   manifest.push({ row_index: r.rowIndex, lead_id: r.leadId || null, business_name: r.name, city: r.city, vertical: r.vertical, category: r.industry, slug: r.slug,
     mockup_url: BASE + "/" + r.slug + "/", address: r.address || null, address_source: r.addressSource || null, phone: r.phone || null,
-    rating: r.rating, review_count: r.count, photo: r.photo.url });
+    rating: r.rating, review_count: r.count, hours: r.hours, services: r.services, photo: r.photo.url });
 }
 const breakdown = {}; manifest.forEach(m => breakdown[m.vertical] = (breakdown[m.vertical] || 0) + 1);
-fs.writeFileSync(path.join(OUT, "manifest.json"), JSON.stringify({ generated_at: new Date().toISOString(), base_url: BASE, input: path.resolve(INPUT), count: manifest.length, vertical_breakdown: breakdown, leads: manifest }, null, 2));
-console.log("Built " + manifest.length + " previews -> " + OUT);
+fs.writeFileSync(path.join(OUT, "manifest.json"), JSON.stringify({ generated_at: new Date().toISOString(), base_url: BASE, input: path.resolve(INPUT), count: manifest.length, excluded_lead_ids: [...EXCLUDE], skipped_count: skipped, vertical_breakdown: breakdown, leads: manifest }, null, 2));
+console.log("Built " + manifest.length + " previews -> " + OUT + (skipped ? " (excluded " + skipped + ": " + [...EXCLUDE].join(", ") + ")" : ""));
 console.log("Verticals: " + JSON.stringify(breakdown));
 console.log("Addresses present: " + manifest.filter(m => m.address).length + " · ratings shown: " + manifest.filter(m => m.rating !== null && m.review_count !== null).length);

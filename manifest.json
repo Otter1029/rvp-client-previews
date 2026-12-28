@@ -1,0 +1,3757 @@
+{
+  "generated_at": "2026-12-28T01:53:45.685Z",
+  "base_url": "https://otter1029.github.io/rvp-client-previews",
+  "input": "/workspace/rvp-client-previews/data/leads-133.json",
+  "count": 132,
+  "excluded_lead_ids": [
+    "RVP-WEB-025"
+  ],
+  "skipped_count": 1,
+  "vertical_breakdown": {
+    "food": 32,
+    "health": 26,
+    "auto": 41,
+    "trades": 11,
+    "landscaping": 4,
+    "retail": 18
+  },
+  "leads": [
+    {
+      "row_index": 2,
+      "lead_id": "RVP-WEB-001",
+      "business_name": "Rita's Famous Tacos 2 and Poquito de Todo",
+      "city": "Ingram",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "ritas-famous-tacos-2-and-poquito-de-todo-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/ritas-famous-tacos-2-and-poquito-de-todo-ingram/",
+      "address": "3130 Junction Hwy # B, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(830) 367-3088",
+      "rating": 4.3,
+      "review_count": 550,
+      "hours": [
+        "Sun Closed",
+        "Mon 6 AM–2 PM",
+        "Tue 6 AM–2 PM",
+        "Wed 6 AM–2 PM",
+        "Thu 6 AM–2 PM",
+        "Fri 6 AM–2 PM",
+        "Sat 6 AM–2 PM"
+      ],
+      "services": [
+        "Mexican restaurant"
+      ],
+      "photo": "https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg"
+    },
+    {
+      "row_index": 3,
+      "lead_id": "RVP-WEB-002",
+      "business_name": "Copper Pot",
+      "city": "Ingram",
+      "vertical": "food",
+      "category": "Family restaurant",
+      "slug": "copper-pot-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/copper-pot-ingram/",
+      "address": "109 TX-39, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(830) 367-2676",
+      "rating": 4.7,
+      "review_count": 215,
+      "hours": [
+        "Sun 9:30 AM–1:30 PM",
+        "Mon Closed",
+        "Tue 8:30 AM–2 PM",
+        "Wed 8:30 AM–2 PM",
+        "Thu 8:30 AM–2 PM",
+        "Fri 8:30 AM–2 PM",
+        "Sat 8:30 AM–2 PM"
+      ],
+      "services": [
+        "Family restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+    },
+    {
+      "row_index": 4,
+      "lead_id": "RVP-WEB-003",
+      "business_name": "Barrera’s Taco Shop",
+      "city": "Ingram",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "barreras-taco-shop-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/barreras-taco-shop-ingram/",
+      "address": "3324 Junction Hwy, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(830) 367-2383",
+      "rating": 4.9,
+      "review_count": 92,
+      "hours": [
+        "Sun 7 AM–3 PM",
+        "Mon Closed",
+        "Tue 7 AM–3 PM",
+        "Wed 7 AM–3 PM",
+        "Thu 7 AM–3 PM",
+        "Fri Closed",
+        "Sat 7 AM–3 PM"
+      ],
+      "services": [
+        "Mexican restaurant"
+      ],
+      "photo": "https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg"
+    },
+    {
+      "row_index": 5,
+      "lead_id": "RVP-WEB-004",
+      "business_name": "The Chop Shop",
+      "city": "Ingram",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "the-chop-shop-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/the-chop-shop-ingram/",
+      "address": "3302 Junction Hwy D, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(469) 223-1850",
+      "rating": 4.8,
+      "review_count": 88,
+      "hours": [
+        "Sun Closed",
+        "Mon Closed",
+        "Tue 9 AM–5 PM",
+        "Wed 9 AM–5 PM",
+        "Thu 9 AM–5 PM",
+        "Fri Closed",
+        "Sat 9 AM–12 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70"
+    },
+    {
+      "row_index": 6,
+      "lead_id": "RVP-WEB-005",
+      "business_name": "D & R Automotive",
+      "city": "Ingram",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "d-and-r-automotive-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/d-and-r-automotive-ingram/",
+      "address": "301 College St, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(830) 367-2860",
+      "rating": 4.6,
+      "review_count": 14,
+      "hours": [],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 7,
+      "lead_id": "RVP-WEB-006",
+      "business_name": "Geraets Welding and Fabrication",
+      "city": "Ingram",
+      "vertical": "trades",
+      "category": "Welder",
+      "slug": "geraets-welding-and-fabrication-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/geraets-welding-and-fabrication-ingram/",
+      "address": "124 Ingram Hills Rd, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(830) 285-0675",
+      "rating": 5,
+      "review_count": 10,
+      "hours": [
+        "Sun Closed",
+        "Mon 8:30 AM–6:30 PM",
+        "Tue 8:30 AM–6:30 PM",
+        "Wed 8:30 AM–6:30 PM",
+        "Thu 8:30 AM–6:30 PM",
+        "Fri 8:30 AM–6:30 PM",
+        "Sat 9 AM–2 PM"
+      ],
+      "services": [
+        "Welder"
+      ],
+      "photo": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1"
+    },
+    {
+      "row_index": 8,
+      "lead_id": "RVP-WEB-007",
+      "business_name": "Water Street Barber Shop",
+      "city": "Kerrville",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "water-street-barber-shop-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/water-street-barber-shop-kerrville/",
+      "address": "209 W Water St, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 257-1950",
+      "rating": 4.4,
+      "review_count": 123,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat 8 AM–12 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70"
+    },
+    {
+      "row_index": 9,
+      "lead_id": "RVP-WEB-008",
+      "business_name": "Moseley Electric",
+      "city": "Kerrville",
+      "vertical": "trades",
+      "category": "Electrician",
+      "slug": "moseley-electric-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/moseley-electric-kerrville/",
+      "address": "101 Quail Valley Dr, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 928-5015",
+      "rating": 4.9,
+      "review_count": 117,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Electrician"
+      ],
+      "photo": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e"
+    },
+    {
+      "row_index": 10,
+      "lead_id": "RVP-WEB-009",
+      "business_name": "Panaderia Montoto",
+      "city": "Kerrville",
+      "vertical": "food",
+      "category": "Bakery",
+      "slug": "panaderia-montoto-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/panaderia-montoto-kerrville/",
+      "address": "1166 Sidney Baker St S, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 315-1999",
+      "rating": 5,
+      "review_count": 110,
+      "hours": [
+        "Sun 6 AM–2 PM",
+        "Mon Closed",
+        "Tue 6 AM–7 PM",
+        "Wed 6 AM–7 PM",
+        "Thu 12 AM–2 PM",
+        "Fri Closed",
+        "Sat 6 AM–7 PM"
+      ],
+      "services": [
+        "Bakery"
+      ],
+      "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "row_index": 11,
+      "lead_id": "RVP-WEB-010",
+      "business_name": "ROYAL'S AUTOMOTIVE EXHAUST & PERFORMANCE",
+      "city": "Kerrville",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "royals-automotive-exhaust-and-performance-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/royals-automotive-exhaust-and-performance-kerrville/",
+      "address": "308 Mill Run, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 315-3905",
+      "rating": 4.6,
+      "review_count": 86,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 12,
+      "lead_id": "RVP-WEB-011",
+      "business_name": "Mosty's Garage",
+      "city": "Kerrville",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "mostys-garage-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/mostys-garage-kerrville/",
+      "address": "101 W Water St, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 257-6714",
+      "rating": 4.9,
+      "review_count": 60,
+      "hours": [],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 13,
+      "lead_id": "RVP-WEB-012",
+      "business_name": "Earnest Roofing",
+      "city": "Kerrville",
+      "vertical": "trades",
+      "category": "Roofing contractor",
+      "slug": "earnest-roofing-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/earnest-roofing-kerrville/",
+      "address": "1308 Bandera Hwy, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 896-7663",
+      "rating": 4.9,
+      "review_count": 41,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Roofing contractor"
+      ],
+      "photo": "https://images.pexels.com/photos/8486972/pexels-photo-8486972.jpeg"
+    },
+    {
+      "row_index": 14,
+      "lead_id": "RVP-WEB-013",
+      "business_name": "Classical Auto and Exhaust",
+      "city": "Kerrville",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "classical-auto-and-exhaust-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/classical-auto-and-exhaust-kerrville/",
+      "address": "127 Cummings Ln, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 367-2828",
+      "rating": 4.8,
+      "review_count": 33,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop",
+        "Auto restoration service",
+        "Brake shop",
+        "Car repair and maintenance service",
+        "Small engine repair service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 15,
+      "lead_id": "RVP-WEB-014",
+      "business_name": "Mendoza Cafe",
+      "city": "Bandera",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "mendoza-cafe-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/mendoza-cafe-bandera/",
+      "address": "680 TX-16, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(830) 796-9332",
+      "rating": 4.1,
+      "review_count": 574,
+      "hours": [
+        "Sun 7 AM–3 PM",
+        "Mon 7 AM–9 PM",
+        "Tue 7 AM–9 PM",
+        "Wed 7 AM–9 PM",
+        "Thu 7 AM–9 PM",
+        "Fri 7 AM–9 PM",
+        "Sat 7 AM–9 PM"
+      ],
+      "services": [
+        "Mexican restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1554118811-1e0d58224f24"
+    },
+    {
+      "row_index": 16,
+      "lead_id": "RVP-WEB-015",
+      "business_name": "Barber on duty",
+      "city": "Bandera",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "barber-on-duty-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/barber-on-duty-bandera/",
+      "address": "12 th, Oak St, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(830) 688-2355",
+      "rating": 4.6,
+      "review_count": 37,
+      "hours": [
+        "Sun Closed",
+        "Mon Closed",
+        "Tue Closed",
+        "Wed 10 AM–5 PM",
+        "Thu 10 AM–5 PM",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 17,
+      "lead_id": "RVP-WEB-016",
+      "business_name": "BRene’s Kitchen",
+      "city": "Comfort",
+      "vertical": "food",
+      "category": "American restaurant",
+      "slug": "brenes-kitchen-comfort",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/brenes-kitchen-comfort/",
+      "address": "429 Front St, Comfort, TX 78013",
+      "address_source": "field",
+      "phone": "(830) 314-1002",
+      "rating": 4.7,
+      "review_count": 233,
+      "hours": [
+        "Sun 8 AM–8 PM",
+        "Mon 10 AM–8 PM",
+        "Tue 10 AM–2 PM",
+        "Wed 10 AM–8 PM",
+        "Thu 10 AM–8 PM",
+        "Fri 8 AM–8 PM",
+        "Sat 8 AM–8 PM"
+      ],
+      "services": [
+        "American restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+    },
+    {
+      "row_index": 18,
+      "lead_id": "RVP-WEB-017",
+      "business_name": "Comfort Barber Co.",
+      "city": "Comfort",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "comfort-barber-co-comfort",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/comfort-barber-co-comfort/",
+      "address": "711 Front St Ste 100, Comfort, TX 78013",
+      "address_source": "field",
+      "phone": "(830) 285-8866",
+      "rating": 4.9,
+      "review_count": 36,
+      "hours": [
+        "Sun Closed",
+        "Mon Closed",
+        "Tue 10 AM–6 PM",
+        "Wed 10 AM–6 PM",
+        "Thu 10 AM–6 PM",
+        "Fri 10 AM–6 PM",
+        "Sat 10 AM–3 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 19,
+      "lead_id": "RVP-WEB-018",
+      "business_name": "NBJ Auto Care",
+      "city": "Comfort",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "nbj-auto-care-comfort",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/nbj-auto-care-comfort/",
+      "address": "1023 US-87 BUS, Comfort, TX 78013",
+      "address_source": "field",
+      "phone": "(830) 995-5896",
+      "rating": 4.7,
+      "review_count": 29,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5:30 PM",
+        "Tue 8 AM–5:30 PM",
+        "Wed 8 AM–5:30 PM",
+        "Thu 8 AM–5:30 PM",
+        "Fri 8 AM–5:30 PM",
+        "Sat 8 AM–1 PM"
+      ],
+      "services": [
+        "Tire shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 20,
+      "lead_id": "RVP-WEB-019",
+      "business_name": "Express Tire & Brake",
+      "city": "Fredericksburg",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "express-tire-and-brake-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/express-tire-and-brake-fredericksburg/",
+      "address": "740 S Washington St, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 992-3518",
+      "rating": 4.2,
+      "review_count": 157,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Tire shop",
+        "Auto repair shop",
+        "Brake shop",
+        "Car inspection station",
+        "Mechanic"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 21,
+      "lead_id": "RVP-WEB-020",
+      "business_name": "MICA'S TIRE & WHEEL",
+      "city": "Fredericksburg",
+      "vertical": "auto",
+      "category": "Tire repair shop",
+      "slug": "micas-tire-and-wheel-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/micas-tire-and-wheel-fredericksburg/",
+      "address": "733 Brehmer Ln Unit 5, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 383-1005",
+      "rating": 5,
+      "review_count": 101,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–6 PM",
+        "Tue 8 AM–6 PM",
+        "Wed 8 AM–6 PM",
+        "Thu 8 AM–6 PM",
+        "Fri 8 AM–6 PM",
+        "Sat 8 AM–2 PM"
+      ],
+      "services": [
+        "Tire repair shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 22,
+      "lead_id": "RVP-WEB-021",
+      "business_name": "B's Automotive Inc",
+      "city": "Fredericksburg",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "bs-automotive-inc-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/bs-automotive-inc-fredericksburg/",
+      "address": "2594 US-290, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 997-5272",
+      "rating": 4.7,
+      "review_count": 48,
+      "hours": [
+        "Sun Closed",
+        "Mon 7:30 AM–5:30 PM",
+        "Tue 7:30 AM–5:30 PM",
+        "Wed 7:30 AM–5:30 PM",
+        "Thu 7:30 AM–5:30 PM",
+        "Fri 7:30 AM–5:30 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 23,
+      "lead_id": "RVP-WEB-022",
+      "business_name": "Compadres Hill Country Cocina LLC",
+      "city": "Boerne",
+      "vertical": "food",
+      "category": "Tex-Mex restaurant",
+      "slug": "compadres-hill-country-cocina-llc-boerne",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/compadres-hill-country-cocina-llc-boerne/",
+      "address": "209 Lohmann St, Boerne, TX 78006",
+      "address_source": "field",
+      "phone": "(830) 331-2198",
+      "rating": 4.7,
+      "review_count": 600,
+      "hours": [
+        "Sun Closed",
+        "Mon 11 AM–2 PM",
+        "Tue 11 AM–2 PM",
+        "Wed 11 AM–2 PM",
+        "Thu 11 AM–2 PM",
+        "Fri Closed",
+        "Sat 11 AM–2 PM"
+      ],
+      "services": [
+        "Tex-Mex restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b"
+    },
+    {
+      "row_index": 24,
+      "lead_id": "RVP-WEB-023",
+      "business_name": "Ritchie Automotive Repair and Alignment",
+      "city": "Boerne",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "ritchie-automotive-repair-and-alignment-boerne",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/ritchie-automotive-repair-and-alignment-boerne/",
+      "address": "29059 I-10, Boerne, TX 78006",
+      "address_source": "field",
+      "phone": "(830) 755-8550",
+      "rating": 4.7,
+      "review_count": 185,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–6 PM",
+        "Tue 8 AM–6 PM",
+        "Wed 8 AM–6 PM",
+        "Thu Closed",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 25,
+      "lead_id": "RVP-WEB-024",
+      "business_name": "BMac's Handyman Service, LLC",
+      "city": "Boerne",
+      "vertical": "trades",
+      "category": "Handyman",
+      "slug": "bmacs-handyman-service-llc-boerne",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/bmacs-handyman-service-llc-boerne/",
+      "address": "112 Esperanza Blvd, Boerne, TX 78006",
+      "address_source": "field",
+      "phone": "(210) 744-9708",
+      "rating": 5,
+      "review_count": 33,
+      "hours": [
+        "Sun 7 AM–5 PM",
+        "Mon 7 AM–5 PM",
+        "Tue 7 AM–5 PM",
+        "Wed 7 AM–5 PM",
+        "Thu 7 AM–5 PM",
+        "Fri 7 AM–5 PM",
+        "Sat 7 AM–5 PM"
+      ],
+      "services": [
+        "Handyman/Handywoman/Handyperson"
+      ],
+      "photo": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789"
+    },
+    {
+      "row_index": 27,
+      "lead_id": "RVP-WEB-026",
+      "business_name": "Keese's Bar-B-Que",
+      "city": "Medina",
+      "vertical": "food",
+      "category": "Cafe",
+      "slug": "keeses-bar-b-que-medina",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/keeses-bar-b-que-medina/",
+      "address": "13869 TX-16, Medina, TX 78055",
+      "address_source": "field",
+      "phone": "(830) 589-7474",
+      "rating": 4.1,
+      "review_count": 113,
+      "hours": [
+        "Sun Closed",
+        "Mon Closed",
+        "Tue Closed",
+        "Wed 7 AM–2 PM",
+        "Thu 7 AM–2 PM",
+        "Fri 7 AM–2 PM",
+        "Sat 8 AM–2 PM"
+      ],
+      "services": [
+        "Barbecue restaurant",
+        "Breakfast restaurant",
+        "Cafe",
+        "Restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd"
+    },
+    {
+      "row_index": 28,
+      "lead_id": "RVP-WEB-027",
+      "business_name": "Average Joe Coffee",
+      "city": "Pipe Creek",
+      "vertical": "food",
+      "category": "Coffee shop",
+      "slug": "average-joe-coffee-pipe-creek",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/average-joe-coffee-pipe-creek/",
+      "address": "9830 TX-16, Pipe Creek, TX 78063",
+      "address_source": "field",
+      "phone": "(303) 330-2058",
+      "rating": 5,
+      "review_count": 86,
+      "hours": [
+        "Sun Closed",
+        "Mon 6 AM–2 PM",
+        "Tue 6 AM–2 PM",
+        "Wed 6 AM–2 PM",
+        "Thu 6 AM–2 PM",
+        "Fri Closed",
+        "Sat 6 AM–2 PM"
+      ],
+      "services": [
+        "Coffee shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+    },
+    {
+      "row_index": 29,
+      "lead_id": "RVP-WEB-028",
+      "business_name": "Los Dos Amigos | Mexican",
+      "city": "Center Point",
+      "vertical": "food",
+      "category": "Restaurant",
+      "slug": "los-dos-amigos-mexican-center-point",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/los-dos-amigos-mexican-center-point/",
+      "address": "322 Ranch to Market Rd 480, Center Point, TX 78010",
+      "address_source": "field",
+      "phone": "(830) 634-2198",
+      "rating": 4.6,
+      "review_count": 116,
+      "hours": [
+        "Sun 7 AM–1:30 PM",
+        "Mon Closed",
+        "Tue 7 AM–8 PM",
+        "Wed 7 AM–8 PM",
+        "Thu 7 AM–8 PM",
+        "Fri 7 AM–9 PM",
+        "Sat 7 AM–8 PM"
+      ],
+      "services": [
+        "Restaurant"
+      ],
+      "photo": "https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg"
+    },
+    {
+      "row_index": 30,
+      "lead_id": "RVP-WEB-029",
+      "business_name": "Tripp's Tire & Bobcat Rental",
+      "city": "Bandera",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "tripps-tire-and-bobcat-rental-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/tripps-tire-and-bobcat-rental-bandera/",
+      "address": "775 Houston St, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(830) 796-3641",
+      "rating": 4.9,
+      "review_count": 285,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat 8 AM–12 PM"
+      ],
+      "services": [
+        "Tire shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 31,
+      "lead_id": "RVP-WEB-030",
+      "business_name": "CXC Welding LLC",
+      "city": "Bandera",
+      "vertical": "trades",
+      "category": "Welder",
+      "slug": "cxc-welding-llc-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/cxc-welding-llc-bandera/",
+      "address": "494 Robindale East Rd, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(830) 460-6673",
+      "rating": 4.9,
+      "review_count": 21,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Welder",
+        "Metal construction company",
+        "Steel erector"
+      ],
+      "photo": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1"
+    },
+    {
+      "row_index": 32,
+      "lead_id": "RVP-WEB-031",
+      "business_name": "Bandera Motorcycle & ATV Repair",
+      "city": "Bandera",
+      "vertical": "auto",
+      "category": "Motorcycle repair shop",
+      "slug": "bandera-motorcycle-and-atv-repair-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/bandera-motorcycle-and-atv-repair-bandera/",
+      "address": "1205 Cottonwood St, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(830) 584-3103",
+      "rating": 4.9,
+      "review_count": 51,
+      "hours": [
+        "Sun Closed",
+        "Mon Closed",
+        "Tue 9 AM–6 PM",
+        "Wed 9 AM–6 PM",
+        "Thu 9 AM–6 PM",
+        "Fri 9 AM–6 PM",
+        "Sat 10 AM–2 PM"
+      ],
+      "services": [
+        "Motorcycle repair shop",
+        "ATV repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 33,
+      "lead_id": "RVP-WEB-032",
+      "business_name": "House Landscaping and Irrigation",
+      "city": "Bandera",
+      "vertical": "landscaping",
+      "category": "Landscape designer",
+      "slug": "house-landscaping-and-irrigation-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/house-landscaping-and-irrigation-bandera/",
+      "address": "1926 TX-16N #1, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(830) 928-9492",
+      "rating": 4.9,
+      "review_count": 27,
+      "hours": [
+        "Sun Closed",
+        "Mon 9 AM–5 PM",
+        "Tue 9 AM–5 PM",
+        "Wed 9 AM–5 PM",
+        "Thu 9 AM–5 PM",
+        "Fri 9 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Landscape designer"
+      ],
+      "photo": "https://images.unsplash.com/photo-1558904541-efa843a96f01"
+    },
+    {
+      "row_index": 34,
+      "lead_id": "RVP-WEB-033",
+      "business_name": "El Jacalito",
+      "city": "Bandera",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "el-jacalito-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/el-jacalito-bandera/",
+      "address": "1207 Cedar St, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(830) 460-3853",
+      "rating": 4.5,
+      "review_count": 542,
+      "hours": [
+        "Sun 7 AM–12 PM",
+        "Mon Closed",
+        "Tue 6:30 AM–2 PM",
+        "Wed 6:30 AM–2 PM",
+        "Thu 6:30 AM–2 PM",
+        "Fri 6:30 AM–2 PM",
+        "Sat 6:30 AM–12 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Breakfast restaurant",
+        "Latin American restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+    },
+    {
+      "row_index": 35,
+      "lead_id": "RVP-WEB-034",
+      "business_name": "The Flour Sack",
+      "city": "Bandera",
+      "vertical": "food",
+      "category": "Bakery",
+      "slug": "the-flour-sack-bandera",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/the-flour-sack-bandera/",
+      "address": "276 TX-16, Bandera, TX 78003",
+      "address_source": "field",
+      "phone": "(254) 548-7143",
+      "rating": 5,
+      "review_count": 14,
+      "hours": [
+        "Sun 7 AM–2 PM",
+        "Mon Closed",
+        "Tue 7 AM–2 PM",
+        "Wed 7 AM–2 PM",
+        "Thu 7 AM–2 PM",
+        "Fri 7 AM–2 PM",
+        "Sat 7 AM–2 PM"
+      ],
+      "services": [
+        "Bakery"
+      ],
+      "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "row_index": 36,
+      "lead_id": "RVP-WEB-035",
+      "business_name": "Eveready Electric, LLC",
+      "city": "Ingram",
+      "vertical": "trades",
+      "category": "Electrician",
+      "slug": "eveready-electric-llc-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/eveready-electric-llc-ingram/",
+      "address": "3164 Junction Hwy Ste E1, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(830) 895-2148",
+      "rating": 4.1,
+      "review_count": 9,
+      "hours": [
+        "Sun Open 24 hours",
+        "Mon Open 24 hours",
+        "Tue Open 24 hours",
+        "Wed Open 24 hours",
+        "Thu Open 24 hours",
+        "Fri Open 24 hours",
+        "Sat Open 24 hours"
+      ],
+      "services": [
+        "Electrician"
+      ],
+      "photo": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e"
+    },
+    {
+      "row_index": 37,
+      "lead_id": "RVP-WEB-036",
+      "business_name": "Tacos Antonio",
+      "city": "Ingram",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "tacos-antonio-ingram",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/tacos-antonio-ingram/",
+      "address": "3269 Junction Hwy, Ingram, TX 78025",
+      "address_source": "field",
+      "phone": "(830) 431-2983",
+      "rating": 5,
+      "review_count": 7,
+      "hours": [
+        "Sun Closed",
+        "Mon 6 AM–2 PM",
+        "Tue 6 AM–2 PM",
+        "Wed 6 AM–2 PM",
+        "Thu 6 AM–2 PM",
+        "Fri 6 AM–2 PM",
+        "Sat 7 AM–1 PM"
+      ],
+      "services": [
+        "Mexican restaurant"
+      ],
+      "photo": "https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg"
+    },
+    {
+      "row_index": 38,
+      "lead_id": "RVP-WEB-037",
+      "business_name": "Snowflake Donuts & Kolaches",
+      "city": "Comfort",
+      "vertical": "food",
+      "category": "Donut shop",
+      "slug": "snowflake-donuts-and-kolaches-comfort",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/snowflake-donuts-and-kolaches-comfort/",
+      "address": "711 Front St, Comfort, TX 78013",
+      "address_source": "field",
+      "phone": "(830) 288-2345",
+      "rating": 4.6,
+      "review_count": 23,
+      "hours": [
+        "Sun 5 AM–1 PM",
+        "Mon 5 AM–1 PM",
+        "Tue 5 AM–1 PM",
+        "Wed 5 AM–1 PM",
+        "Thu 5 AM–1 PM",
+        "Fri 5 AM–1 PM",
+        "Sat 5 AM–1 PM"
+      ],
+      "services": [
+        "Donut shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47"
+    },
+    {
+      "row_index": 39,
+      "lead_id": "RVP-WEB-038",
+      "business_name": "Natural Nails & Spa",
+      "city": "Comfort",
+      "vertical": "health",
+      "category": "Nail salon",
+      "slug": "natural-nails-and-spa-comfort",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/natural-nails-and-spa-comfort/",
+      "address": "20 US-87, Comfort, TX 78013",
+      "address_source": "field",
+      "phone": "(830) 995-3939",
+      "rating": 4.7,
+      "review_count": 35,
+      "hours": [
+        "Sun Closed",
+        "Mon Closed",
+        "Tue 10 AM–6 PM",
+        "Wed 10 AM–6 PM",
+        "Thu 10 AM–6 PM",
+        "Fri 10 AM–6 PM",
+        "Sat 10 AM–6 PM"
+      ],
+      "services": [
+        "Nail salon"
+      ],
+      "photo": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f"
+    },
+    {
+      "row_index": 40,
+      "lead_id": "RVP-WEB-039",
+      "business_name": "Gerald’s Appliance & Plumbing Repairs",
+      "city": "Comfort",
+      "vertical": "trades",
+      "category": "Plumber",
+      "slug": "geralds-appliance-and-plumbing-repairs-comfort",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/geralds-appliance-and-plumbing-repairs-comfort/",
+      "address": "46 Old No 9 Hwy, Comfort, TX 78013",
+      "address_source": "field",
+      "phone": "(830) 329-2470",
+      "rating": 3.7,
+      "review_count": 13,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Plumber"
+      ],
+      "photo": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789"
+    },
+    {
+      "row_index": 41,
+      "lead_id": "RVP-WEB-040",
+      "business_name": "Royal Auto Trim",
+      "city": "Kerrville",
+      "vertical": "auto",
+      "category": "Auto upholsterer",
+      "slug": "royal-auto-trim-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/royal-auto-trim-kerrville/",
+      "address": "2610 Memorial Blvd, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 896-3767",
+      "rating": 5,
+      "review_count": 19,
+      "hours": [
+        "Sun Closed",
+        "Mon 9 AM–5 PM",
+        "Tue 9 AM–5 PM",
+        "Wed 9 AM–5 PM",
+        "Thu 9 AM–5 PM",
+        "Fri 9 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto upholsterer",
+        "Car detailing service",
+        "Car repair and maintenance service"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 42,
+      "lead_id": "RVP-WEB-041",
+      "business_name": "Guadalupe Contractors",
+      "city": "Kerrville",
+      "vertical": "landscaping",
+      "category": "Fence contractor",
+      "slug": "guadalupe-contractors-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/guadalupe-contractors-kerrville/",
+      "address": "1526 Ranchero Rd Unit A, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 377-0293",
+      "rating": 5,
+      "review_count": 24,
+      "hours": [
+        "Sun Closed",
+        "Mon 8:30 AM–5 PM",
+        "Tue 8:30 AM–5 PM",
+        "Wed 8:30 AM–5 PM",
+        "Thu 8:30 AM–5 PM",
+        "Fri 8:30 AM–3 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Fence contractor"
+      ],
+      "photo": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b"
+    },
+    {
+      "row_index": 43,
+      "lead_id": "RVP-WEB-042",
+      "business_name": "Jalisco Garage",
+      "city": "Kerrville",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "jalisco-garage-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/jalisco-garage-kerrville/",
+      "address": "5852 TX-27, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 257-8244",
+      "rating": 4.1,
+      "review_count": 48,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–6 PM",
+        "Tue 8 AM–6 PM",
+        "Wed 8 AM–6 PM",
+        "Thu 8 AM–6 PM",
+        "Fri 8 AM–6 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 44,
+      "lead_id": "RVP-WEB-043",
+      "business_name": "Hill Country Fades Barbershop",
+      "city": "Kerrville",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "hill-country-fades-barbershop-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/hill-country-fades-barbershop-kerrville/",
+      "address": "93 Coronado Dr N #4, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 315-2171",
+      "rating": 4.8,
+      "review_count": 47,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–6 PM",
+        "Tue 8 AM–6 PM",
+        "Wed 8 AM–6 PM",
+        "Thu 8 AM–6 PM",
+        "Fri 8 AM–6 PM",
+        "Sat 8 AM–2 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70"
+    },
+    {
+      "row_index": 45,
+      "lead_id": "RVP-WEB-044",
+      "business_name": "Joe's equipment repair",
+      "city": "Kerrville",
+      "vertical": "auto",
+      "category": "Small engine repair service",
+      "slug": "joes-equipment-repair-kerrville",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/joes-equipment-repair-kerrville/",
+      "address": "1208 Sidney Baker S, Kerrville, TX 78028",
+      "address_source": "field",
+      "phone": "(830) 955-3548",
+      "rating": 5,
+      "review_count": 16,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Small engine repair service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 46,
+      "lead_id": "RVP-WEB-045",
+      "business_name": "Krauskopf Tire & Wheel LLC",
+      "city": "Fredericksburg",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "krauskopf-tire-and-wheel-llc-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/krauskopf-tire-and-wheel-llc-fredericksburg/",
+      "address": "101 Jack Nixon Rd, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 997-7475",
+      "rating": 4.4,
+      "review_count": 130,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat 8 AM–12 PM"
+      ],
+      "services": [
+        "Tire shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 47,
+      "lead_id": "RVP-WEB-046",
+      "business_name": "American Muffler & Brake",
+      "city": "Fredericksburg",
+      "vertical": "auto",
+      "category": "Muffler shop",
+      "slug": "american-muffler-and-brake-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/american-muffler-and-brake-fredericksburg/",
+      "address": "1230 S State Hwy 16, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 990-8757",
+      "rating": 4.8,
+      "review_count": 55,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Muffler shop",
+        "Mechanic"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 48,
+      "lead_id": "RVP-WEB-047",
+      "business_name": "Rode's Iron & Pipe Yard",
+      "city": "Fredericksburg",
+      "vertical": "trades",
+      "category": "Welder",
+      "slug": "rodes-iron-and-pipe-yard-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/rodes-iron-and-pipe-yard-fredericksburg/",
+      "address": "203 S Lincoln St, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 997-5256",
+      "rating": 5,
+      "review_count": 18,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Welder"
+      ],
+      "photo": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1"
+    },
+    {
+      "row_index": 49,
+      "lead_id": "RVP-WEB-048",
+      "business_name": "Fredericksburg Tire and Auto",
+      "city": "Fredericksburg",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "fredericksburg-tire-and-auto-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/fredericksburg-tire-and-auto-fredericksburg/",
+      "address": "1500 US-290 Ste 3B, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 456-0949",
+      "rating": 4.8,
+      "review_count": 68,
+      "hours": [
+        "Sun Closed",
+        "Mon 9 AM–5 PM",
+        "Tue 9 AM–5 PM",
+        "Wed 9 AM–5 PM",
+        "Thu 9 AM–5 PM",
+        "Fri 9 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 50,
+      "lead_id": "RVP-WEB-049",
+      "business_name": "Hometown Automotive Fbg",
+      "city": "Fredericksburg",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "hometown-automotive-fbg-fredericksburg",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/hometown-automotive-fbg-fredericksburg/",
+      "address": "1500 US-290 Unit 2A, Fredericksburg, TX 78624",
+      "address_source": "field",
+      "phone": "(830) 998-8085",
+      "rating": 5,
+      "review_count": 19,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–3 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 51,
+      "lead_id": "RVP-WEB-050",
+      "business_name": "Mission Upholstery",
+      "city": "Boerne",
+      "vertical": "retail",
+      "category": "Upholstery shop",
+      "slug": "mission-upholstery-boerne",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/mission-upholstery-boerne/",
+      "address": "122 W Theissen St, Boerne, TX 78006",
+      "address_source": "field",
+      "phone": "(830) 249-8422",
+      "rating": 5,
+      "review_count": 23,
+      "hours": [
+        "Sun Closed",
+        "Mon 10 AM–6 PM",
+        "Tue 10 AM–6 PM",
+        "Wed 10 AM–6 PM",
+        "Thu 10 AM–6 PM",
+        "Fri 10 AM–6 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Upholstery shop",
+        "Auto upholsterer"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 52,
+      "lead_id": "RVP-WEB-051",
+      "business_name": "W & W Tire",
+      "city": "Boerne",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "w-and-w-tire-boerne",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/w-and-w-tire-boerne/",
+      "address": "32800 I-10, Boerne, TX 78006",
+      "address_source": "field",
+      "phone": "(830) 249-8749",
+      "rating": 4.9,
+      "review_count": 206,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Tire shop",
+        "Auto repair shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 53,
+      "lead_id": "RVP-WEB-052",
+      "business_name": "Mike's Automotive",
+      "city": "Boerne",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "mikes-automotive-boerne",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/mikes-automotive-boerne/",
+      "address": "41205 I-10 Bldg c, Boerne, TX 78006",
+      "address_source": "field",
+      "phone": "(830) 230-5103",
+      "rating": 5,
+      "review_count": 52,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu Closed",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop",
+        "Lawn mower repair service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 54,
+      "lead_id": "RVP-WEB-053",
+      "business_name": "Ben's Automotive - Professional Auto Care",
+      "city": "Bulverde",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "bens-automotive-professional-auto-care-bulverde",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/bens-automotive-professional-auto-care-bulverde/",
+      "address": "1259 Grassland Dr, Bulverde, TX 78163",
+      "address_source": "field",
+      "phone": "(309) 716-2288",
+      "rating": 4.9,
+      "review_count": 38,
+      "hours": [
+        "Sun Closed",
+        "Mon 9 AM–5 PM",
+        "Tue 9 AM–5 PM",
+        "Wed Closed",
+        "Thu 9 AM–5 PM",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 55,
+      "lead_id": "RVP-WEB-054",
+      "business_name": "Texas Diesel Specialists",
+      "city": "Bulverde",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "texas-diesel-specialists-bulverde",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/texas-diesel-specialists-bulverde/",
+      "address": "120 Grusendorf Rd, Bulverde, TX 78163",
+      "address_source": "field",
+      "phone": "(830) 252-2805",
+      "rating": 5,
+      "review_count": 18,
+      "hours": [
+        "Sun Closed",
+        "Mon 7:30 AM–5 PM",
+        "Tue 7:30 AM–5 PM",
+        "Wed 7:30 AM–5 PM",
+        "Thu 7:30 AM–5 PM",
+        "Fri 7:30 AM–5 PM",
+        "Sat 9 AM–12 PM"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 56,
+      "lead_id": "RVP-WEB-055",
+      "business_name": "Ricos Tacos Mexican Food",
+      "city": "Bulverde",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "ricos-tacos-mexican-food-bulverde",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/ricos-tacos-mexican-food-bulverde/",
+      "address": "30070 Hwy 281 #242, Bulverde, TX 78163",
+      "address_source": "field",
+      "phone": "(830) 438-0622",
+      "rating": 4.2,
+      "review_count": 642,
+      "hours": [
+        "Sun Closed",
+        "Mon 6 AM–3 PM",
+        "Tue 6 AM–3 PM",
+        "Wed 6 AM–3 PM",
+        "Thu 6 AM–3 PM",
+        "Fri 6 AM–3 PM",
+        "Sat 6 AM–3 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Breakfast restaurant",
+        "Tex-Mex restaurant",
+        "Restaurant",
+        "Taco restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b"
+    },
+    {
+      "row_index": 57,
+      "lead_id": "RVP-WEB-056",
+      "business_name": "El Senor Villa Tire Shop LLC",
+      "city": "Spring Branch",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "el-senor-villa-tire-shop-llc-spring-branch",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/el-senor-villa-tire-shop-llc-spring-branch/",
+      "address": "8545 US Hwy 281 N, 8545 Hwy 281, Spring Branch, TX 78070",
+      "address_source": "field",
+      "phone": "(830) 885-4740",
+      "rating": 4.7,
+      "review_count": 210,
+      "hours": [
+        "Sun Closed",
+        "Mon 7:30 AM–6:30 PM",
+        "Tue 7:30 AM–6:30 PM",
+        "Wed 7:30 AM–6:30 PM",
+        "Thu 7:30 AM–6:30 PM",
+        "Fri 7:30 AM–5 PM",
+        "Sat 8 AM–5 PM"
+      ],
+      "services": [
+        "Tire shop",
+        "Brake shop",
+        "Car repair and maintenance service"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 58,
+      "lead_id": "RVP-WEB-057",
+      "business_name": "JB Aire",
+      "city": "Spring Branch",
+      "vertical": "trades",
+      "category": "HVAC contractor",
+      "slug": "jb-aire-spring-branch",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/jb-aire-spring-branch/",
+      "address": "755 Dove Tree Rd, Spring Branch, TX 78070",
+      "address_source": "field",
+      "phone": "(830) 885-6640",
+      "rating": 5,
+      "review_count": 60,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu Closed",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "HVAC contractor"
+      ],
+      "photo": "https://images.pexels.com/photos/8486972/pexels-photo-8486972.jpeg"
+    },
+    {
+      "row_index": 59,
+      "lead_id": "RVP-WEB-058",
+      "business_name": "Great Price Lawn and Tree Care",
+      "city": "Spring Branch",
+      "vertical": "landscaping",
+      "category": "Tree service",
+      "slug": "great-price-lawn-and-tree-care-spring-branch",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/great-price-lawn-and-tree-care-spring-branch/",
+      "address": "410 Horseshoe Track, Spring Branch, TX 78070",
+      "address_source": "field",
+      "phone": "(210) 518-9649",
+      "rating": 4.9,
+      "review_count": 108,
+      "hours": [
+        "Sun 7 AM–9 PM",
+        "Mon 7 AM–9 PM",
+        "Tue 7 AM–9 PM",
+        "Wed 7 AM–9 PM",
+        "Thu 7 AM–9 PM",
+        "Fri 7 AM–9 PM",
+        "Sat 7 AM–9 PM"
+      ],
+      "services": [
+        "Tree service",
+        "Arborist service",
+        "Landscaper",
+        "Lawn care service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b"
+    },
+    {
+      "row_index": 60,
+      "lead_id": "RVP-WEB-059",
+      "business_name": "Mi Familia Taco Shop",
+      "city": "Spring Branch",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "mi-familia-taco-shop-spring-branch",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/mi-familia-taco-shop-spring-branch/",
+      "address": "2021 Puter Creek Rd, Spring Branch, TX 78070",
+      "address_source": "field",
+      "phone": "(210) 859-7850",
+      "rating": 4.7,
+      "review_count": 283,
+      "hours": [
+        "Sun 8 AM–2 PM",
+        "Mon 6:30 AM–3 PM",
+        "Tue 6:30 AM–3 PM",
+        "Wed 6:30 AM–3 PM",
+        "Thu 6:30 AM–9 PM",
+        "Fri 6:30 AM–10 PM",
+        "Sat 6:30 AM–10 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Breakfast restaurant",
+        "Burrito restaurant",
+        "Lunch restaurant",
+        "Taco restaurant"
+      ],
+      "photo": "https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg"
+    },
+    {
+      "row_index": 61,
+      "lead_id": "RVP-WEB-060",
+      "business_name": "Wimberley Feed & Pet Supply",
+      "city": "Wimberley",
+      "vertical": "retail",
+      "category": "Pet supply store",
+      "slug": "wimberley-feed-and-pet-supply-wimberley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/wimberley-feed-and-pet-supply-wimberley/",
+      "address": "5329, 14211 Ranch Rd 12, Wimberley, TX 78676",
+      "address_source": "field",
+      "phone": "(512) 847-3980",
+      "rating": 5,
+      "review_count": 60,
+      "hours": [
+        "Sun 10 AM–4 PM",
+        "Mon 8 AM–6 PM",
+        "Tue 8 AM–6 PM",
+        "Wed 8 AM–6 PM",
+        "Thu 8 AM–6 PM",
+        "Fri 8 AM–6 PM",
+        "Sat 8 AM–4 PM"
+      ],
+      "services": [
+        "Pet supply store"
+      ],
+      "photo": "https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d"
+    },
+    {
+      "row_index": 62,
+      "lead_id": "RVP-WEB-061",
+      "business_name": "QD Nails & Spa",
+      "city": "Wimberley",
+      "vertical": "health",
+      "category": "Nail salon",
+      "slug": "qd-nails-and-spa-wimberley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/qd-nails-and-spa-wimberley/",
+      "address": "203 Stillwater Rd #1, Wimberley, TX 78676",
+      "address_source": "field",
+      "phone": "(512) 722-3772",
+      "rating": 4.9,
+      "review_count": 111,
+      "hours": [
+        "Sun Closed",
+        "Mon 10 AM–6:30 PM",
+        "Tue 10 AM–6:30 PM",
+        "Wed 10 AM–6:30 PM",
+        "Thu 10 AM–6:30 PM",
+        "Fri Closed",
+        "Sat 10 AM–6:30 PM"
+      ],
+      "services": [
+        "Nail salon"
+      ],
+      "photo": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f"
+    },
+    {
+      "row_index": 63,
+      "lead_id": "RVP-WEB-062",
+      "business_name": "Corky's Plaza Barber Shop",
+      "city": "Wimberley",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "corkys-plaza-barber-shop-wimberley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/corkys-plaza-barber-shop-wimberley/",
+      "address": "14500 Ranch Rd 12 #10, Wimberley, TX 78676",
+      "address_source": "field",
+      "phone": "(512) 847-3644",
+      "rating": 3.9,
+      "review_count": 23,
+      "hours": [
+        "Sun Closed",
+        "Mon 9 AM–5 PM",
+        "Tue 9 AM–5 PM",
+        "Wed 9 AM–4 PM",
+        "Thu 9 AM–4 PM",
+        "Fri 9 AM–4 PM",
+        "Sat 9 AM–12 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 64,
+      "lead_id": "RVP-WEB-063",
+      "business_name": "Petersen Tire",
+      "city": "Johnson City",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "petersen-tire-johnson-city",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/petersen-tire-johnson-city/",
+      "address": "209 Hwy 281, Johnson City, TX 78636",
+      "address_source": "field",
+      "phone": "(830) 868-2004",
+      "rating": 5,
+      "review_count": 68,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Tire shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 65,
+      "lead_id": "RVP-WEB-064",
+      "business_name": "Johnson City Hydro Gas",
+      "city": "Johnson City",
+      "vertical": "retail",
+      "category": "Propane supplier",
+      "slug": "johnson-city-hydro-gas-johnson-city",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/johnson-city-hydro-gas-johnson-city/",
+      "address": "410 Hwy 281, Johnson City, TX 78636",
+      "address_source": "field",
+      "phone": "(830) 868-7412",
+      "rating": 4.3,
+      "review_count": 6,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Propane supplier",
+        "Gas company"
+      ],
+      "photo": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04"
+    },
+    {
+      "row_index": 66,
+      "lead_id": "RVP-WEB-065",
+      "business_name": "The Pit Stop",
+      "city": "Marble Falls",
+      "vertical": "auto",
+      "category": "Oil change service",
+      "slug": "the-pit-stop-marble-falls",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/the-pit-stop-marble-falls/",
+      "address": "2415 Commerce St #1B, Marble Falls, TX 78654",
+      "address_source": "field",
+      "phone": "(830) 613-9111",
+      "rating": 4.9,
+      "review_count": 241,
+      "hours": [
+        "Sun Closed",
+        "Mon 8:30 AM–5 PM",
+        "Tue 8:30 AM–5 PM",
+        "Wed 8:30 AM–5 PM",
+        "Thu 8:30 AM–5 PM",
+        "Fri 8:30 AM–5 PM",
+        "Sat 9 AM–12 PM"
+      ],
+      "services": [
+        "Oil change service",
+        "Brake shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 67,
+      "lead_id": "RVP-WEB-066",
+      "business_name": "Perez Automotive LLC",
+      "city": "Marble Falls",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "perez-automotive-llc-marble-falls",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/perez-automotive-llc-marble-falls/",
+      "address": "5236 N U.S. Hwy 281, Marble Falls, TX 78654",
+      "address_source": "field",
+      "phone": "(830) 613-5700",
+      "rating": 5,
+      "review_count": 32,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu Closed",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 68,
+      "lead_id": "RVP-WEB-067",
+      "business_name": "Ed's Classic Upholstery",
+      "city": "Marble Falls",
+      "vertical": "retail",
+      "category": "Upholstery shop",
+      "slug": "eds-classic-upholstery-marble-falls",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/eds-classic-upholstery-marble-falls/",
+      "address": "1900 2nd St, Marble Falls, TX 78654",
+      "address_source": "field",
+      "phone": "(830) 693-7471",
+      "rating": 4.2,
+      "review_count": 77,
+      "hours": [
+        "Sun Closed",
+        "Mon 8 AM–5 PM",
+        "Tue 8 AM–5 PM",
+        "Wed 8 AM–5 PM",
+        "Thu 8 AM–5 PM",
+        "Fri 8 AM–5 PM",
+        "Sat Closed"
+      ],
+      "services": [
+        "Upholstery shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 69,
+      "lead_id": "RVP-WEB-068",
+      "business_name": "Thread & Needle Creations",
+      "city": "Marble Falls",
+      "vertical": "retail",
+      "category": "Clothing alteration service",
+      "slug": "thread-and-needle-creations-marble-falls",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/thread-and-needle-creations-marble-falls/",
+      "address": "911 9th St, Marble Falls, TX 78654",
+      "address_source": "field",
+      "phone": "(830) 693-9807",
+      "rating": 4.7,
+      "review_count": 41,
+      "hours": [
+        "Sun Closed",
+        "Mon Closed",
+        "Tue 1–5 PM",
+        "Wed 1–5 PM",
+        "Thu Closed",
+        "Fri Closed",
+        "Sat Closed"
+      ],
+      "services": [
+        "Clothing alteration service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04"
+    },
+    {
+      "row_index": 70,
+      "lead_id": "RVP-WEB-069",
+      "business_name": "J & C Auto Services",
+      "city": "Helotes",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "j-and-c-auto-services-helotes",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/j-and-c-auto-services-helotes/",
+      "address": "11725 Leslie Rd, Helotes, TX 78023",
+      "address_source": "field",
+      "phone": "(210) 695-3111",
+      "rating": 4.8,
+      "review_count": 119,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–6 PM",
+        "Tuesday: 8 AM–6 PM",
+        "Wednesday: 8 AM–6 PM",
+        "Thursday: 8 AM–6 PM",
+        "Friday: 8 AM–6 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 71,
+      "lead_id": "RVP-WEB-070",
+      "business_name": "J Gibson Salon and Spa",
+      "city": "Helotes",
+      "vertical": "health",
+      "category": "Beauty salon",
+      "slug": "j-gibson-salon-and-spa-helotes",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/j-gibson-salon-and-spa-helotes/",
+      "address": "14359 Old Bandera Rd Unit 6, Helotes, TX 78023",
+      "address_source": "field",
+      "phone": "(210) 973-6009",
+      "rating": 5,
+      "review_count": 72,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–4:30 PM",
+        "Tuesday: 9 AM–4:30 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: 9 AM–6 PM"
+      ],
+      "services": [
+        "Beauty salon",
+        "Waxing hair removal service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f"
+    },
+    {
+      "row_index": 72,
+      "lead_id": "RVP-WEB-071",
+      "business_name": "Ella's Barber Shop & Beauty Salon",
+      "city": "Helotes",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "ella-s-barber-shop-and-beauty-salon-helotes",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/ella-s-barber-shop-and-beauty-salon-helotes/",
+      "address": "18834 Bandera Rd, Helotes, TX 78023",
+      "address_source": "field",
+      "phone": "(210) 695-3311",
+      "rating": 4.6,
+      "review_count": 61,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: 9 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: 8 AM–4 PM"
+      ],
+      "services": [
+        "Barber shop",
+        "Beauty salon",
+        "Hairdresser"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 73,
+      "lead_id": "RVP-WEB-072",
+      "business_name": "TechMasters Auto Center",
+      "city": "Helotes",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "techmasters-auto-center-helotes",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/techmasters-auto-center-helotes/",
+      "address": "10874 Leslie Rd, Helotes, TX 78023",
+      "address_source": "field",
+      "phone": "(210) 695-1144",
+      "rating": 4.7,
+      "review_count": 38,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5 PM",
+        "Tuesday: 8 AM–5 PM",
+        "Wednesday: 8 AM–5 PM",
+        "Thursday: 8 AM–5 PM",
+        "Friday: 8 AM–5 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 74,
+      "lead_id": "RVP-WEB-073",
+      "business_name": "Kennedy Paint & Body",
+      "city": "Helotes",
+      "vertical": "auto",
+      "category": "Auto body shop",
+      "slug": "kennedy-paint-and-body-helotes",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/kennedy-paint-and-body-helotes/",
+      "address": "14992 Scenic Loop Rd A, Helotes, TX 78023",
+      "address_source": "field",
+      "phone": "(210) 695-3650",
+      "rating": 4.8,
+      "review_count": 23,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5 PM",
+        "Tuesday: 8 AM–5 PM",
+        "Wednesday: 8 AM–5 PM",
+        "Thursday: 8 AM–5 PM",
+        "Friday: 8 AM–5 PM",
+        "Saturday: 9 AM–5 PM"
+      ],
+      "services": [
+        "Auto body shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 75,
+      "lead_id": "RVP-WEB-074",
+      "business_name": "Cafe San Luis",
+      "city": "Leon Valley",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "cafe-san-luis-leon-valley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/cafe-san-luis-leon-valley/",
+      "address": "5754 Evers Rd, Leon Valley, TX 78238",
+      "address_source": "field",
+      "phone": "(210) 681-1155",
+      "rating": 4.4,
+      "review_count": 565,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 6 AM–3 PM",
+        "Tuesday: 6 AM–3 PM",
+        "Wednesday: 6 AM–3 PM",
+        "Thursday: 6 AM–3 PM",
+        "Friday: 6 AM–3 PM",
+        "Saturday: 6 AM–3 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Breakfast restaurant",
+        "Cafe",
+        "Restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+    },
+    {
+      "row_index": 76,
+      "lead_id": "RVP-WEB-075",
+      "business_name": "Mom & Son Bakery Puerto Rican Bakery",
+      "city": "Leon Valley",
+      "vertical": "food",
+      "category": "Bakery",
+      "slug": "mom-and-son-bakery-puerto-rican-bakery-leon-valley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/mom-and-son-bakery-puerto-rican-bakery-leon-valley/",
+      "address": "6430 Bandera Rd, Leon Valley, TX 78238",
+      "address_source": "field",
+      "phone": "(210) 941-9138",
+      "rating": 4.9,
+      "review_count": 270,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 6 AM–2 PM",
+        "Tuesday: 6 AM–2 PM",
+        "Wednesday: 6 AM–2 PM",
+        "Thursday: 6 AM–2 PM",
+        "Friday: 6 AM–2 PM",
+        "Saturday: 6 AM–2 PM"
+      ],
+      "services": [
+        "Bakery"
+      ],
+      "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "row_index": 77,
+      "lead_id": "RVP-WEB-076",
+      "business_name": "Halftime Cuts",
+      "city": "Leon Valley",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "halftime-cuts-leon-valley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/halftime-cuts-leon-valley/",
+      "address": "6501 Bandera Rd, Leon Valley, TX 78238",
+      "address_source": "field",
+      "phone": "(726) 444-0937",
+      "rating": 4.8,
+      "review_count": 224,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: 10 AM–7 PM",
+        "Wednesday: 10 AM–7 PM",
+        "Thursday: 10 AM–7 PM",
+        "Friday: 10 AM–7 PM",
+        "Saturday: 10 AM–6 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 78,
+      "lead_id": "RVP-WEB-077",
+      "business_name": "FadeMasters Barber Shop",
+      "city": "Leon Valley",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "fademasters-barber-shop-leon-valley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/fademasters-barber-shop-leon-valley/",
+      "address": "6893 Bandera Rd #2, Leon Valley, TX 78238",
+      "address_source": "field",
+      "phone": "(210) 256-2887",
+      "rating": 4.3,
+      "review_count": 168,
+      "hours": [
+        "Sunday: 11 AM–5 PM",
+        "Monday: 11 AM–7 PM",
+        "Tuesday: 11 AM–7 PM",
+        "Wednesday: 11 AM–7 PM",
+        "Thursday: 11 AM–7 PM",
+        "Friday: 11 AM–7 PM",
+        "Saturday: 9 AM–5 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70"
+    },
+    {
+      "row_index": 79,
+      "lead_id": "RVP-WEB-078",
+      "business_name": "Cuts Unlimited",
+      "city": "Leon Valley",
+      "vertical": "health",
+      "category": "Hair salon",
+      "slug": "cuts-unlimited-leon-valley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/cuts-unlimited-leon-valley/",
+      "address": "6812 Poss Rd Ste 112, Leon Valley, TX 78238",
+      "address_source": "field",
+      "phone": "(210) 509-4099",
+      "rating": 4.6,
+      "review_count": 62,
+      "hours": [
+        "Sunday: 11 AM–4 PM",
+        "Monday: 9 AM–5 PM",
+        "Tuesday: 9 AM–5 PM",
+        "Wednesday: Closed",
+        "Thursday: 9 AM–5 PM",
+        "Friday: 9 AM–5 PM",
+        "Saturday: 9 AM–4 PM"
+      ],
+      "services": [
+        "Hair salon"
+      ],
+      "photo": "https://images.unsplash.com/photo-1560066984-138dadb4c035"
+    },
+    {
+      "row_index": 80,
+      "lead_id": "RVP-WEB-079",
+      "business_name": "Pena Auto Body",
+      "city": "Leon Valley",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "pena-auto-body-leon-valley",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/pena-auto-body-leon-valley/",
+      "address": "6312 Grissom Rd, Leon Valley, TX 78238",
+      "address_source": "field",
+      "phone": "(210) 843-7467",
+      "rating": 4.5,
+      "review_count": 24,
+      "hours": [
+        "Sunday: Open 24 hours",
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 81,
+      "lead_id": "RVP-WEB-080",
+      "business_name": "Ruiz Tailor Shop",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Tailor",
+      "slug": "ruiz-tailor-shop-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/ruiz-tailor-shop-san-antonio/",
+      "address": "1724 Fredericksburg Rd, San Antonio, TX 78201",
+      "address_source": "field",
+      "phone": "(210) 785-9800",
+      "rating": 4.8,
+      "review_count": 161,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–6 PM",
+        "Tuesday: 9 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: 9 AM–2 PM"
+      ],
+      "services": [
+        "Tailor"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 82,
+      "lead_id": "RVP-WEB-081",
+      "business_name": "Excellent Alterations by Sissy",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Tailor",
+      "slug": "excellent-alterations-by-sissy-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/excellent-alterations-by-sissy-san-antonio/",
+      "address": "11888 Starcrest Dr Ste 108, San Antonio, TX 78247",
+      "address_source": "field",
+      "phone": "(210) 286-6702",
+      "rating": 4.9,
+      "review_count": 832,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: 11 AM–5 PM"
+      ],
+      "services": [
+        "Tailor",
+        "Clothing alteration service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1528698827591-e19ccd7bc23d"
+    },
+    {
+      "row_index": 83,
+      "lead_id": "RVP-WEB-082",
+      "business_name": "Martha's Designs and Alterations",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Tailor",
+      "slug": "martha-s-designs-and-alterations-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/martha-s-designs-and-alterations-san-antonio/",
+      "address": "501 Denver Blvd, San Antonio, TX 78210",
+      "address_source": "field",
+      "phone": "(210) 753-4969",
+      "rating": 4.9,
+      "review_count": 657,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–6 PM",
+        "Tuesday: 8 AM–6 PM",
+        "Wednesday: 8 AM–6 PM",
+        "Thursday: 8 AM–6 PM",
+        "Friday: 8 AM–6 PM",
+        "Saturday: 9 AM–3 PM"
+      ],
+      "services": [
+        "Tailor",
+        "Clothing alteration service",
+        "Dressmaker"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 84,
+      "lead_id": "RVP-WEB-083",
+      "business_name": "Texas Shoe Repair",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Shoe repair shop",
+      "slug": "texas-shoe-repair-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/texas-shoe-repair-san-antonio/",
+      "address": "2267 NW Military Hwy, San Antonio, TX 78213",
+      "address_source": "field",
+      "phone": "(210) 908-9522",
+      "rating": 4.7,
+      "review_count": 206,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–6 PM",
+        "Tuesday: 9 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: 9 AM–2 PM"
+      ],
+      "services": [
+        "Shoe repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 85,
+      "lead_id": "RVP-WEB-084",
+      "business_name": "Highland Park Boot & Shoe Repair",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Shoe repair shop",
+      "slug": "highland-park-boot-and-shoe-repair-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/highland-park-boot-and-shoe-repair-san-antonio/",
+      "address": "710 N New Braunfels Ave, San Antonio, TX 78202",
+      "address_source": "field",
+      "phone": "(210) 778-2360",
+      "rating": 4.6,
+      "review_count": 65,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–4 PM",
+        "Tuesday: 9 AM–4 PM",
+        "Wednesday: 9 AM–4 PM",
+        "Thursday: 9 AM–4 PM",
+        "Friday: 9 AM–3 PM",
+        "Saturday: 9 AM–3 PM"
+      ],
+      "services": [
+        "Shoe repair shop",
+        "Boot repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 86,
+      "lead_id": "RVP-WEB-085",
+      "business_name": "Albert's Auto Upholstery Since 1975 By Appointment Only",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Auto upholsterer",
+      "slug": "albert-s-auto-upholstery-since-1975-by-appointment-only-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/albert-s-auto-upholstery-since-1975-by-appointment-only-san-antonio/",
+      "address": "837 S General McMullen Dr, San Antonio, TX 78237",
+      "address_source": "field",
+      "phone": "(210) 436-2287",
+      "rating": 4.6,
+      "review_count": 97,
+      "hours": [],
+      "services": [
+        "Auto upholsterer"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 87,
+      "lead_id": "RVP-WEB-086",
+      "business_name": "Cardona Welding Shop",
+      "city": "San Antonio",
+      "vertical": "trades",
+      "category": "Welder",
+      "slug": "cardona-welding-shop-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/cardona-welding-shop-san-antonio/",
+      "address": "1823 S Brazos St, San Antonio, TX 78207",
+      "address_source": "field",
+      "phone": "(210) 224-8347",
+      "rating": 4.1,
+      "review_count": 67,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–4:30 PM",
+        "Tuesday: 9 AM–4:30 PM",
+        "Wednesday: 9 AM–4:30 PM",
+        "Thursday: 9 AM–4:30 PM",
+        "Friday: 9 AM–4:30 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Welder",
+        "Aluminum welder"
+      ],
+      "photo": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1"
+    },
+    {
+      "row_index": 88,
+      "lead_id": "RVP-WEB-087",
+      "business_name": "Trevino Tire Shop",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Tire shop",
+      "slug": "trevino-tire-shop-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/trevino-tire-shop-san-antonio/",
+      "address": "710 N Zarzamora St, San Antonio, TX 78207",
+      "address_source": "field",
+      "phone": "(210) 787-2790",
+      "rating": 4.2,
+      "review_count": 524,
+      "hours": [
+        "Sunday: 8 AM–10 PM",
+        "Monday: 8 AM–10 PM",
+        "Tuesday: 8 AM–10 PM",
+        "Wednesday: 8 AM–10 PM",
+        "Thursday: 8 AM–10 PM",
+        "Friday: 8 AM–10 PM",
+        "Saturday: 8 AM–10 PM"
+      ],
+      "services": [
+        "Tire shop"
+      ],
+      "photo": "https://images.pexels.com/photos/3807517/pexels-photo-3807517.jpeg"
+    },
+    {
+      "row_index": 89,
+      "lead_id": "RVP-WEB-088",
+      "business_name": "Romo's Auto repair & electric",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Auto electrical service",
+      "slug": "romo-s-auto-repair-and-electric-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/romo-s-auto-repair-and-electric-san-antonio/",
+      "address": "1815 W Martin St, San Antonio, TX 78207",
+      "address_source": "field",
+      "phone": "(210) 214-3876",
+      "rating": 4.6,
+      "review_count": 224,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8:30 AM–6 PM",
+        "Tuesday: 8:30 AM–6 PM",
+        "Wednesday: 8:30 AM–6 PM",
+        "Thursday: 8:30 AM–6 PM",
+        "Friday: 8:30 AM–6 PM",
+        "Saturday: 8 AM–1 PM"
+      ],
+      "services": [
+        "Auto electrical service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 90,
+      "lead_id": "RVP-WEB-089",
+      "business_name": "Sam's Hybrid Auto Repair",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "sam-s-hybrid-auto-repair-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/sam-s-hybrid-auto-repair-san-antonio/",
+      "address": "102 New Laredo Hwy, San Antonio, TX 78211",
+      "address_source": "field",
+      "phone": "(210) 400-1000",
+      "rating": 4.9,
+      "review_count": 280,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–5 PM",
+        "Tuesday: 9 AM–5 PM",
+        "Wednesday: 9 AM–5 PM",
+        "Thursday: 9 AM–5 PM",
+        "Friday: 9 AM–5 PM",
+        "Saturday: 9 AM–3 PM"
+      ],
+      "services": [
+        "Auto repair shop",
+        "Auto tune up service",
+        "Mechanic"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 91,
+      "lead_id": "RVP-WEB-090",
+      "business_name": "La Superior Bakery",
+      "city": "San Antonio",
+      "vertical": "food",
+      "category": "Bakery",
+      "slug": "la-superior-bakery-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/la-superior-bakery-san-antonio/",
+      "address": "519 Pleasanton Rd, San Antonio, TX 78214",
+      "address_source": "field",
+      "phone": "(210) 924-1616",
+      "rating": 4.5,
+      "review_count": 548,
+      "hours": [
+        "Sunday: 6 AM–8 PM",
+        "Monday: 6 AM–8 PM",
+        "Tuesday: 6 AM–8 PM",
+        "Wednesday: 6 AM–8 PM",
+        "Thursday: 6 AM–8 PM",
+        "Friday: 6 AM–8 PM",
+        "Saturday: 6 AM–8 PM"
+      ],
+      "services": [
+        "Bakery"
+      ],
+      "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "row_index": 92,
+      "lead_id": "RVP-WEB-091",
+      "business_name": "Fiesta Bakery",
+      "city": "San Antonio",
+      "vertical": "food",
+      "category": "Bakery",
+      "slug": "fiesta-bakery-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/fiesta-bakery-san-antonio/",
+      "address": "44 W Mitchell St, San Antonio, TX 78204",
+      "address_source": "field",
+      "phone": "(210) 533-3116",
+      "rating": 4.7,
+      "review_count": 497,
+      "hours": [
+        "Sunday: 6 AM–7 PM",
+        "Monday: Closed",
+        "Tuesday: 6 AM–3 PM",
+        "Wednesday: 6 AM–3 PM",
+        "Thursday: 6 AM–3 PM",
+        "Friday: 6 AM–3 PM",
+        "Saturday: 6 AM–7 PM"
+      ],
+      "services": [
+        "Bakery"
+      ],
+      "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "row_index": 93,
+      "lead_id": "RVP-WEB-092",
+      "business_name": "My Tia's Mexican Restaurant",
+      "city": "San Antonio",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "my-tia-s-mexican-restaurant-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/my-tia-s-mexican-restaurant-san-antonio/",
+      "address": "514 Pleasanton Rd, San Antonio, TX 78214",
+      "address_source": "field",
+      "phone": "(210) 455-0777",
+      "rating": 4.6,
+      "review_count": 1080,
+      "hours": [
+        "Sunday: 8 AM–2 PM",
+        "Monday: 6:30 AM–2 PM",
+        "Tuesday: 6:30 AM–2 PM",
+        "Wednesday: Closed",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: 6:30 AM–2 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+    },
+    {
+      "row_index": 94,
+      "lead_id": "RVP-WEB-093",
+      "business_name": "Alamo Barbershop",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "alamo-barbershop-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/alamo-barbershop-san-antonio/",
+      "address": "2115 Goliad Rd Ste 101, San Antonio, TX 78223",
+      "address_source": "field",
+      "phone": "(210) 956-4766",
+      "rating": 4.9,
+      "review_count": 445,
+      "hours": [
+        "Sunday: 9:30 AM–3 PM",
+        "Monday: 9:30 AM–8 PM",
+        "Tuesday: 9:30 AM–8 PM",
+        "Wednesday: 9:30 AM–8 PM",
+        "Thursday: 9:30 AM–4 PM",
+        "Friday: Closed",
+        "Saturday: 9:30 AM–8 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 95,
+      "lead_id": "RVP-WEB-094",
+      "business_name": "Patriot Cuts Barber Shop",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "patriot-cuts-barber-shop-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/patriot-cuts-barber-shop-san-antonio/",
+      "address": "3246 Broadway, San Antonio, TX 78209",
+      "address_source": "field",
+      "phone": "(210) 822-0780",
+      "rating": 4.7,
+      "review_count": 241,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: 10 AM–6 PM",
+        "Wednesday: 10 AM–6 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 96,
+      "lead_id": "RVP-WEB-095",
+      "business_name": "Fashion Doggie Salon",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Pet groomer",
+      "slug": "fashion-doggie-salon-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/fashion-doggie-salon-san-antonio/",
+      "address": "1802 W Hildebrand Ave, San Antonio, TX 78201",
+      "address_source": "field",
+      "phone": "(210) 917-2293",
+      "rating": 5,
+      "review_count": 299,
+      "hours": [
+        "Sunday: 9 AM–5 PM",
+        "Monday: 9 AM–5 PM",
+        "Tuesday: 9 AM–5 PM",
+        "Wednesday: 9 AM–5 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Pet groomer"
+      ],
+      "photo": "https://images.unsplash.com/photo-1560066984-138dadb4c035"
+    },
+    {
+      "row_index": 97,
+      "lead_id": "RVP-WEB-096",
+      "business_name": "Blanco Alterations & Tailor",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Tailor",
+      "slug": "blanco-alterations-and-tailor-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/blanco-alterations-and-tailor-san-antonio/",
+      "address": "6469 Blanco Rd, San Antonio, TX 78216",
+      "address_source": "field",
+      "phone": "(210) 340-4054",
+      "rating": 4.8,
+      "review_count": 130,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–5 PM",
+        "Tuesday: 9 AM–5 PM",
+        "Wednesday: Closed",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: 9 AM–1 PM"
+      ],
+      "services": [
+        "Tailor"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 98,
+      "lead_id": "RVP-WEB-097",
+      "business_name": "Colonies North Shoe Repair",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Shoe repair shop",
+      "slug": "colonies-north-shoe-repair-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/colonies-north-shoe-repair-san-antonio/",
+      "address": "3517 Oakgate Dr, San Antonio, TX 78230",
+      "address_source": "field",
+      "phone": "(210) 696-8950",
+      "rating": 4.8,
+      "review_count": 169,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 10 AM–4:30 PM",
+        "Tuesday: 10 AM–4:30 PM",
+        "Wednesday: 10 AM–4:30 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Shoe repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 99,
+      "lead_id": "RVP-WEB-098",
+      "business_name": "Certified Automotive Repair Service",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "certified-automotive-repair-service-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/certified-automotive-repair-service-san-antonio/",
+      "address": "108 Nova Mae Dr, San Antonio, TX 78216",
+      "address_source": "field",
+      "phone": "(210) 342-2222",
+      "rating": 4.8,
+      "review_count": 176,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5 PM",
+        "Tuesday: 8 AM–5 PM",
+        "Wednesday: 8 AM–5 PM",
+        "Thursday: 8 AM–5 PM",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto repair shop",
+        "Auto air conditioning service",
+        "Auto tune up service",
+        "Brake shop",
+        "Car repair and maintenance service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 100,
+      "lead_id": "RVP-WEB-099",
+      "business_name": "Lee Custom Tailoring",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Tailor",
+      "slug": "lee-custom-tailoring-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/lee-custom-tailoring-san-antonio/",
+      "address": "8806 Huebner Rd, San Antonio, TX 78240",
+      "address_source": "field",
+      "phone": "(210) 558-4886",
+      "rating": 4.4,
+      "review_count": 143,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–7 PM",
+        "Tuesday: 9 AM–7 PM",
+        "Wednesday: 9 AM–7 PM",
+        "Thursday: 9 AM–7 PM",
+        "Friday: 9 AM–7 PM",
+        "Saturday: 9 AM–5 PM"
+      ],
+      "services": [
+        "Tailor"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 101,
+      "lead_id": "RVP-WEB-100",
+      "business_name": "Lennie's Alterations",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Tailor",
+      "slug": "lennie-s-alterations-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/lennie-s-alterations-san-antonio/",
+      "address": "10907 Wurzbach Rd, San Antonio, TX 78230",
+      "address_source": "field",
+      "phone": "(210) 699-9679",
+      "rating": 4.5,
+      "review_count": 185,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–6 PM",
+        "Tuesday: 9 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: 9 AM–5 PM"
+      ],
+      "services": [
+        "Tailor",
+        "Dressmaker",
+        "Clothing alteration service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 102,
+      "lead_id": "RVP-WEB-101",
+      "business_name": "Pena Brothers Upholstery",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Auto sunroof shop",
+      "slug": "pena-brothers-upholstery-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/pena-brothers-upholstery-san-antonio/",
+      "address": "5305 Bandera Rd, San Antonio, TX 78238",
+      "address_source": "field",
+      "phone": "(210) 647-4200",
+      "rating": 4.7,
+      "review_count": 267,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5 PM",
+        "Tuesday: 8 AM–5 PM",
+        "Wednesday: 8 AM–5 PM",
+        "Thursday: 8 AM–5 PM",
+        "Friday: 8 AM–5 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto sunroof shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 103,
+      "lead_id": "RVP-WEB-102",
+      "business_name": "Bear Auto Repair",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "bear-auto-repair-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/bear-auto-repair-san-antonio/",
+      "address": "1621 S Hackberry St, San Antonio, TX 78210",
+      "address_source": "field",
+      "phone": "(210) 531-9668",
+      "rating": 5,
+      "review_count": 71,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–6 PM",
+        "Tuesday: 9 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 104,
+      "lead_id": "RVP-WEB-103",
+      "business_name": "Ryan’s Paint and Body",
+      "city": "San Antonio",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "ryans-paint-and-body-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/ryans-paint-and-body-san-antonio/",
+      "address": "7823 Marina Dr Ste 102, San Antonio, TX 78250",
+      "address_source": "field",
+      "phone": "(210) 265-1218",
+      "rating": 4.8,
+      "review_count": 73,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–6 PM",
+        "Tuesday: 8 AM–6 PM",
+        "Wednesday: 8 AM–6 PM",
+        "Thursday: 8 AM–3 PM",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3"
+    },
+    {
+      "row_index": 105,
+      "lead_id": "RVP-WEB-104",
+      "business_name": "Taqueria Los Cuates",
+      "city": "San Antonio",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "taqueria-los-cuates-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/taqueria-los-cuates-san-antonio/",
+      "address": "732 S Alamo St, San Antonio, TX 78205",
+      "address_source": "field",
+      "phone": "(210) 999-5274",
+      "rating": 4.6,
+      "review_count": 977,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 12–10 PM",
+        "Tuesday: 12 PM–12 AM",
+        "Wednesday: 12 PM–12 AM",
+        "Thursday: 12 PM–12 AM",
+        "Friday: 12 PM–2 AM",
+        "Saturday: 2 PM–2 AM"
+      ],
+      "services": [
+        "Mexican restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+    },
+    {
+      "row_index": 106,
+      "lead_id": "RVP-WEB-105",
+      "business_name": "Julio's Taqueria",
+      "city": "San Antonio",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "julio-s-taqueria-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/julio-s-taqueria-san-antonio/",
+      "address": "2031 Bandera Rd, San Antonio, TX 78228",
+      "address_source": "field",
+      "phone": "(210) 432-6800",
+      "rating": 4.4,
+      "review_count": 504,
+      "hours": [
+        "Sunday: 7:30 AM–2:30 PM",
+        "Monday: 6 AM–2 PM",
+        "Tuesday: 6 AM–2 PM",
+        "Wednesday: 6 AM–2 PM",
+        "Thursday: 6 AM–2 PM",
+        "Friday: 6 AM–2 PM",
+        "Saturday: 6 AM–2 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Breakfast restaurant",
+        "Brunch restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+    },
+    {
+      "row_index": 107,
+      "lead_id": "RVP-WEB-106",
+      "business_name": "El Noa Noa Mexican Cafe",
+      "city": "San Antonio",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "el-noa-noa-mexican-cafe-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/el-noa-noa-mexican-cafe-san-antonio/",
+      "address": "1502 N Zarzamora St, San Antonio, TX 78207",
+      "address_source": "field",
+      "phone": "(210) 475-3228",
+      "rating": 4.2,
+      "review_count": 309,
+      "hours": [
+        "Sunday: 7:30 AM–3 PM",
+        "Monday: 6 AM–8 PM",
+        "Tuesday: 6 AM–8 PM",
+        "Wednesday: 6 AM–8 PM",
+        "Thursday: 6 AM–8 PM",
+        "Friday: 6 AM–8 PM",
+        "Saturday: 6 AM–8 PM"
+      ],
+      "services": [
+        "Mexican restaurant"
+      ],
+      "photo": "https://images.pexels.com/photos/2092507/pexels-photo-2092507.jpeg"
+    },
+    {
+      "row_index": 108,
+      "lead_id": "RVP-WEB-107",
+      "business_name": "Rizo's Hair Design",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Beauty salon",
+      "slug": "rizo-s-hair-design-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/rizo-s-hair-design-san-antonio/",
+      "address": "829 Rayburn Dr, San Antonio, TX 78221",
+      "address_source": "field",
+      "phone": "(210) 927-1201",
+      "rating": 4.9,
+      "review_count": 164,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: 9:30 AM–6 PM",
+        "Wednesday: 9:30 AM–6 PM",
+        "Thursday: 9:30 AM–6 PM",
+        "Friday: 9:30 AM–6 PM",
+        "Saturday: 9:30 AM–3 PM"
+      ],
+      "services": [
+        "Beauty salon"
+      ],
+      "photo": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f"
+    },
+    {
+      "row_index": 109,
+      "lead_id": "RVP-WEB-108",
+      "business_name": "Lupita's Salon De Belleza",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Hair salon",
+      "slug": "lupita-s-salon-de-belleza-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/lupita-s-salon-de-belleza-san-antonio/",
+      "address": "3823 SW Military Dr Suite#1, San Antonio, TX 78211",
+      "address_source": "field",
+      "phone": "(210) 923-2258",
+      "rating": 4.2,
+      "review_count": 230,
+      "hours": [
+        "Sunday: 8 AM–7 PM",
+        "Monday: 9 AM–5 PM",
+        "Tuesday: 8 AM–7 PM",
+        "Wednesday: 8 AM–7 PM",
+        "Thursday: 8 AM–7 PM",
+        "Friday: 8 AM–7 PM",
+        "Saturday: 8 AM–7 PM"
+      ],
+      "services": [
+        "Hair salon",
+        "Beauty salon"
+      ],
+      "photo": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f"
+    },
+    {
+      "row_index": 110,
+      "lead_id": "RVP-WEB-109",
+      "business_name": "Barber Shop On Main",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "barber-shop-on-main-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/barber-shop-on-main-san-antonio/",
+      "address": "307 N Main Ave, San Antonio, TX 78205",
+      "address_source": "field",
+      "phone": "(210) 541-4119",
+      "rating": 4.9,
+      "review_count": 159,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–6 PM",
+        "Tuesday: 9 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: 9 AM–6 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 111,
+      "lead_id": "RVP-WEB-110",
+      "business_name": "Scissors Palace",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Hair salon",
+      "slug": "scissors-palace-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/scissors-palace-san-antonio/",
+      "address": "4320 S Gevers St #200, San Antonio, TX 78223",
+      "address_source": "field",
+      "phone": "(210) 531-9599",
+      "rating": 4.9,
+      "review_count": 147,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: 10 AM–7 PM",
+        "Wednesday: 10 AM–7 PM",
+        "Thursday: 10 AM–7 PM",
+        "Friday: 10 AM–7 PM",
+        "Saturday: 9 AM–5 PM"
+      ],
+      "services": [
+        "Hair salon",
+        "Beauty salon"
+      ],
+      "photo": "https://images.unsplash.com/photo-1560066984-138dadb4c035"
+    },
+    {
+      "row_index": 112,
+      "lead_id": "RVP-WEB-111",
+      "business_name": "A & D Alterations",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Clothing alteration service",
+      "slug": "a-and-d-alterations-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/a-and-d-alterations-san-antonio/",
+      "address": "7870 Culebra Rd #3, San Antonio, TX 78251",
+      "address_source": "field",
+      "phone": "(210) 521-4729",
+      "rating": 4.4,
+      "review_count": 201,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: 10 AM–6 PM",
+        "Wednesday: 10 AM–6 PM",
+        "Thursday: 10 AM–6 PM",
+        "Friday: 10 AM–5 PM",
+        "Saturday: 10 AM–5 PM"
+      ],
+      "services": [
+        "Clothing alteration service"
+      ],
+      "photo": "https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+    },
+    {
+      "row_index": 113,
+      "lead_id": "RVP-WEB-112",
+      "business_name": "Top Tails Grooming Salon",
+      "city": "San Antonio",
+      "vertical": "health",
+      "category": "Pet groomer",
+      "slug": "top-tails-grooming-salon-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/top-tails-grooming-salon-san-antonio/",
+      "address": "3606 Avenue B, San Antonio, TX 78209",
+      "address_source": "field",
+      "phone": "(210) 757-3688",
+      "rating": 4.7,
+      "review_count": 43,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–3 PM",
+        "Tuesday: 8 AM–3 PM",
+        "Wednesday: 8 AM–3 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Pet groomer"
+      ],
+      "photo": "https://images.unsplash.com/photo-1560066984-138dadb4c035"
+    },
+    {
+      "row_index": 114,
+      "lead_id": "RVP-WEB-113",
+      "business_name": "Alamo City Furniture Upholstery",
+      "city": "San Antonio",
+      "vertical": "retail",
+      "category": "Upholstery shop",
+      "slug": "alamo-city-furniture-upholstery-san-antonio",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/alamo-city-furniture-upholstery-san-antonio/",
+      "address": "336 Castroville Rd, San Antonio, TX 78207",
+      "address_source": "field",
+      "phone": "(210) 435-5483",
+      "rating": 5,
+      "review_count": 24,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5:30 PM",
+        "Tuesday: 8 AM–5:30 PM",
+        "Wednesday: 8 AM–5:30 PM",
+        "Thursday: 8 AM–5:30 PM",
+        "Friday: 8 AM–5:30 PM",
+        "Saturday: 10 AM–2 PM"
+      ],
+      "services": [
+        "Upholstery shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 115,
+      "lead_id": "RVP-WEB-114",
+      "business_name": "Monterrey Cafe",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "monterrey-cafe-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/monterrey-cafe-new-braunfels/",
+      "address": "2570 S I-35 South Frontage Rd, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 626-2500",
+      "rating": 4.3,
+      "review_count": 1061,
+      "hours": [
+        "Sunday: 4 AM–2:30 PM",
+        "Monday: 4 AM–2:30 PM",
+        "Tuesday: 4 AM–2:30 PM",
+        "Wednesday: 4 AM–2:30 PM",
+        "Thursday: 4 AM–2:30 PM",
+        "Friday: 4 AM–2:30 PM",
+        "Saturday: 4 AM–2:30 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Breakfast restaurant",
+        "Cafe"
+      ],
+      "photo": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+    },
+    {
+      "row_index": 116,
+      "lead_id": "RVP-WEB-115",
+      "business_name": "Sal-O-Mon Family Restaurant",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "sal-o-mon-family-restaurant-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/sal-o-mon-family-restaurant-new-braunfels/",
+      "address": "311 FM306, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(210) 451-0142",
+      "rating": 4.6,
+      "review_count": 624,
+      "hours": [
+        "Sunday: 9 AM–3 PM",
+        "Monday: Closed",
+        "Tuesday: 11 AM–8 PM",
+        "Wednesday: 11 AM–8 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: 9 AM–9 PM"
+      ],
+      "services": [
+        "Mexican restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+    },
+    {
+      "row_index": 117,
+      "lead_id": "RVP-WEB-116",
+      "business_name": "New Braunfels Tortilleria",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Mexican restaurant",
+      "slug": "new-braunfels-tortilleria-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/new-braunfels-tortilleria-new-braunfels/",
+      "address": "1681 Spur St, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 625-0217",
+      "rating": 4.4,
+      "review_count": 541,
+      "hours": [
+        "Sunday: 7 AM–2 PM",
+        "Monday: 6 AM–2 PM",
+        "Tuesday: 6 AM–2 PM",
+        "Wednesday: 6 AM–2 PM",
+        "Thursday: 6 AM–2 PM",
+        "Friday: 6 AM–2 PM",
+        "Saturday: 7 AM–2 PM"
+      ],
+      "services": [
+        "Mexican restaurant",
+        "Latin American restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+    },
+    {
+      "row_index": 118,
+      "lead_id": "RVP-WEB-117",
+      "business_name": "Razor Tite Barber Shop",
+      "city": "New Braunfels",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "razor-tite-barber-shop-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/razor-tite-barber-shop-new-braunfels/",
+      "address": "Robert Aleman, 697 S Seguin Ave, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 387-6884",
+      "rating": 4.6,
+      "review_count": 428,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5 PM",
+        "Tuesday: 8 AM–5 PM",
+        "Wednesday: 8 AM–5 PM",
+        "Thursday: 8 AM–5 PM",
+        "Friday: 8 AM–5 PM",
+        "Saturday: 8 AM–12 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 119,
+      "lead_id": "RVP-WEB-118",
+      "business_name": "Total Automotive LLC",
+      "city": "New Braunfels",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "total-automotive-llc-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/total-automotive-llc-new-braunfels/",
+      "address": "1360 S Business 35, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(210) 510-9919",
+      "rating": 4.8,
+      "review_count": 324,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–5 PM",
+        "Tuesday: 9 AM–5 PM",
+        "Wednesday: 9 AM–5 PM",
+        "Thursday: 9 AM–5 PM",
+        "Friday: 9 AM–5 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 120,
+      "lead_id": "RVP-WEB-119",
+      "business_name": "Donut Palace",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Donut shop",
+      "slug": "donut-palace-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/donut-palace-new-braunfels/",
+      "address": "113 I-35, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 625-9797",
+      "rating": 4.8,
+      "review_count": 321,
+      "hours": [
+        "Sunday: 6:30 AM–2 PM",
+        "Monday: 6:30 AM–12:30 PM",
+        "Tuesday: 6:30 AM–12:30 PM",
+        "Wednesday: 6:30 AM–12:30 PM",
+        "Thursday: 6:30 AM–12:30 PM",
+        "Friday: 6:30 AM–12:30 PM",
+        "Saturday: 6:30 AM–2 PM"
+      ],
+      "services": [
+        "Donut shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+    },
+    {
+      "row_index": 121,
+      "lead_id": "RVP-WEB-120",
+      "business_name": "New City Bakery",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Bakery",
+      "slug": "new-city-bakery-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/new-city-bakery-new-braunfels/",
+      "address": "1304 W San Antonio St, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 620-7128",
+      "rating": 4.6,
+      "review_count": 247,
+      "hours": [
+        "Sunday: 6 AM–3 PM",
+        "Monday: 6 AM–6 PM",
+        "Tuesday: 6 AM–6 PM",
+        "Wednesday: 6 AM–6 PM",
+        "Thursday: 6 AM–6 PM",
+        "Friday: 6 AM–6 PM",
+        "Saturday: 6 AM–5 PM"
+      ],
+      "services": [
+        "Bakery"
+      ],
+      "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "row_index": 122,
+      "lead_id": "RVP-WEB-121",
+      "business_name": "Smiley's Leather & Shoe Fix It",
+      "city": "New Braunfels",
+      "vertical": "retail",
+      "category": "Shoe repair shop",
+      "slug": "smiley-s-leather-and-shoe-fix-it-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/smiley-s-leather-and-shoe-fix-it-new-braunfels/",
+      "address": "880 S Business IH 35, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 624-2262",
+      "rating": 4.8,
+      "review_count": 173,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–6 PM",
+        "Tuesday: Closed",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: Closed",
+        "Friday: 9 AM–4 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Shoe repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 123,
+      "lead_id": "RVP-WEB-122",
+      "business_name": "Saenz Boot and Shoe Repair",
+      "city": "New Braunfels",
+      "vertical": "retail",
+      "category": "Boot repair shop",
+      "slug": "saenz-boot-and-shoe-repair-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/saenz-boot-and-shoe-repair-new-braunfels/",
+      "address": "735 Kroesche Ln, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 312-6233",
+      "rating": 4.5,
+      "review_count": 53,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–6 PM",
+        "Tuesday: 9 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Boot repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1472851294608-062f824d29cc"
+    },
+    {
+      "row_index": 124,
+      "lead_id": "RVP-WEB-123",
+      "business_name": "Pop’s BBQ",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Barbecue restaurant",
+      "slug": "pops-bbq-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/pops-bbq-new-braunfels/",
+      "address": "3745 Francis Harris Ln, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 629-2494",
+      "rating": 4.9,
+      "review_count": 47,
+      "hours": [
+        "Sunday: 11 AM–2 PM",
+        "Monday: Closed",
+        "Tuesday: Closed",
+        "Wednesday: Closed",
+        "Thursday: Closed",
+        "Friday: Closed",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Barbecue restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd"
+    },
+    {
+      "row_index": 125,
+      "lead_id": "RVP-WEB-124",
+      "business_name": "Urban Mutt",
+      "city": "New Braunfels",
+      "vertical": "health",
+      "category": "Pet groomer",
+      "slug": "urban-mutt-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/urban-mutt-new-braunfels/",
+      "address": "D, 242 S Business IH 35, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 627-4336",
+      "rating": 4.7,
+      "review_count": 113,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 10 AM–6 PM",
+        "Tuesday: 8 AM–6 PM",
+        "Wednesday: 9 AM–6 PM",
+        "Thursday: 9 AM–6 PM",
+        "Friday: 9 AM–6 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Pet groomer"
+      ],
+      "photo": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70"
+    },
+    {
+      "row_index": 126,
+      "lead_id": "RVP-WEB-125",
+      "business_name": "Noah's Ark Boarding & Grooming",
+      "city": "New Braunfels",
+      "vertical": "health",
+      "category": "Pet groomer",
+      "slug": "noah-s-ark-boarding-and-grooming-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/noah-s-ark-boarding-and-grooming-new-braunfels/",
+      "address": "1389 Industrial St # D, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 626-6624",
+      "rating": 4.5,
+      "review_count": 99,
+      "hours": [
+        "Sunday: 8:30–10:30 AM, 5–6:30 PM",
+        "Monday: 7:30 AM–5 PM",
+        "Tuesday: 7:30 AM–5 PM",
+        "Wednesday: 7:30 AM–5 PM",
+        "Thursday: 7:30 AM–5 PM",
+        "Friday: 7:30 AM–5 PM",
+        "Saturday: 8:30–10:30 AM, 5–6:30 PM"
+      ],
+      "services": [
+        "Pet groomer"
+      ],
+      "photo": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f"
+    },
+    {
+      "row_index": 127,
+      "lead_id": "RVP-WEB-126",
+      "business_name": "Plumbing Matters",
+      "city": "New Braunfels",
+      "vertical": "trades",
+      "category": "Plumber",
+      "slug": "plumbing-matters-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/plumbing-matters-new-braunfels/",
+      "address": "232 Trade Center Dr, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 708-0541",
+      "rating": 4.7,
+      "review_count": 64,
+      "hours": [
+        "Sunday: Open 24 hours",
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours",
+        "Wednesday: Open 24 hours",
+        "Thursday: Open 24 hours",
+        "Friday: Open 24 hours",
+        "Saturday: Open 24 hours"
+      ],
+      "services": [
+        "Plumber"
+      ],
+      "photo": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789"
+    },
+    {
+      "row_index": 128,
+      "lead_id": "RVP-WEB-127",
+      "business_name": "SRJ LAWN & LANDSCAPING LLC",
+      "city": "New Braunfels",
+      "vertical": "landscaping",
+      "category": "Lawn care service",
+      "slug": "srj-lawn-and-landscaping-llc-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/srj-lawn-and-landscaping-llc-new-braunfels/",
+      "address": "663 NW Crossing Dr, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 837-3934",
+      "rating": 4.8,
+      "review_count": 30,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 7 AM–6 PM",
+        "Tuesday: 7 AM–6 PM",
+        "Wednesday: 7 AM–6 PM",
+        "Thursday: 7 AM–6 PM",
+        "Friday: 8 AM–4:30 PM",
+        "Saturday: 8 AM–12 PM"
+      ],
+      "services": [
+        "Lawn care service",
+        "Landscaper"
+      ],
+      "photo": "https://images.unsplash.com/photo-1558904541-efa843a96f01"
+    },
+    {
+      "row_index": 129,
+      "lead_id": "RVP-WEB-128",
+      "business_name": "Taquitos Jalisco",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Taco restaurant",
+      "slug": "taquitos-jalisco-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/taquitos-jalisco-new-braunfels/",
+      "address": "1592 W San Antonio St, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 481-4486",
+      "rating": 4.6,
+      "review_count": 148,
+      "hours": [
+        "Sunday: 10 AM–11 PM",
+        "Monday: Closed",
+        "Tuesday: 10 AM–11 PM",
+        "Wednesday: 10 AM–11 PM",
+        "Thursday: 10 AM–11 PM",
+        "Friday: 10 AM–12 AM",
+        "Saturday: 10 AM–12 AM"
+      ],
+      "services": [
+        "Taco restaurant"
+      ],
+      "photo": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+    },
+    {
+      "row_index": 130,
+      "lead_id": "RVP-WEB-129",
+      "business_name": "New Braunfels Bakery & Cakes",
+      "city": "New Braunfels",
+      "vertical": "food",
+      "category": "Bakery",
+      "slug": "new-braunfels-bakery-and-cakes-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/new-braunfels-bakery-and-cakes-new-braunfels/",
+      "address": "1050 I-35 Ste 400, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 387-4444",
+      "rating": 4.8,
+      "review_count": 149,
+      "hours": [
+        "Sunday: 8 AM–4 PM",
+        "Monday: 8 AM–8 PM",
+        "Tuesday: 8 AM–8 PM",
+        "Wednesday: 8 AM–8 PM",
+        "Thursday: 8 AM–8 PM",
+        "Friday: 8 AM–8 PM",
+        "Saturday: 8 AM–8 PM"
+      ],
+      "services": [
+        "Bakery"
+      ],
+      "photo": "https://images.unsplash.com/photo-1509440159596-0249088772ff"
+    },
+    {
+      "row_index": 131,
+      "lead_id": "RVP-WEB-130",
+      "business_name": "Jerry’s Automotive",
+      "city": "New Braunfels",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "jerrys-automotive-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/jerrys-automotive-new-braunfels/",
+      "address": "1520 S Business IH 35, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(737) 932-1045",
+      "rating": 4.8,
+      "review_count": 145,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5 PM",
+        "Tuesday: 8 AM–5 PM",
+        "Wednesday: 8 AM–5 PM",
+        "Thursday: 8 AM–5 PM",
+        "Friday: 8 AM–5 PM",
+        "Saturday: Closed"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 132,
+      "lead_id": "RVP-WEB-131",
+      "business_name": "MKT Garage",
+      "city": "New Braunfels",
+      "vertical": "auto",
+      "category": "Auto repair shop",
+      "slug": "mkt-garage-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/mkt-garage-new-braunfels/",
+      "address": "1480 Post Rd, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 632-5158",
+      "rating": 4.3,
+      "review_count": 132,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 8 AM–5:30 PM",
+        "Tuesday: 8 AM–5:30 PM",
+        "Wednesday: 8 AM–5:30 PM",
+        "Thursday: 8 AM–5:30 PM",
+        "Friday: 8 AM–5:30 PM",
+        "Saturday: 8 AM–5:30 PM"
+      ],
+      "services": [
+        "Auto repair shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1487754180451-c456f719a1fc"
+    },
+    {
+      "row_index": 133,
+      "lead_id": "RVP-WEB-132",
+      "business_name": "The Elite Barber Shop",
+      "city": "New Braunfels",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "the-elite-barber-shop-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/the-elite-barber-shop-new-braunfels/",
+      "address": "226 W San Antonio St, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 515-7575",
+      "rating": 4.5,
+      "review_count": 159,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: 9 AM–5 PM",
+        "Tuesday: 9 AM–5 PM",
+        "Wednesday: 9 AM–5 PM",
+        "Thursday: 9 AM–5 PM",
+        "Friday: 9 AM–5 PM",
+        "Saturday: 9 AM–3 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    },
+    {
+      "row_index": 134,
+      "lead_id": "RVP-WEB-133",
+      "business_name": "Wagenfuehr's Buckhorn Barber Shop",
+      "city": "New Braunfels",
+      "vertical": "health",
+      "category": "Barber shop",
+      "slug": "wagenfuehr-s-buckhorn-barber-shop-new-braunfels",
+      "mockup_url": "https://otter1029.github.io/rvp-client-previews/wagenfuehr-s-buckhorn-barber-shop-new-braunfels/",
+      "address": "521 W San Antonio St, New Braunfels, TX 78130",
+      "address_source": "field",
+      "phone": "(830) 660-6537",
+      "rating": 4.9,
+      "review_count": 20,
+      "hours": [
+        "Sunday: Closed",
+        "Monday: Closed",
+        "Tuesday: 9:30 AM–5 PM",
+        "Wednesday: 9:30 AM–5 PM",
+        "Thursday: 9:30 AM–5 PM",
+        "Friday: 9:30 AM–5 PM",
+        "Saturday: 9:30 AM–12 PM"
+      ],
+      "services": [
+        "Barber shop"
+      ],
+      "photo": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1"
+    }
+  ]
+}
